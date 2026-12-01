@@ -1,0 +1,1631 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ড্রিম সিটি | আন নূর প্রপার্টিজ — স্বপ্নের আবাসন • শান্তি, আস্থা ও দ্বীনি পরিবেশ</title>
+  <meta name="description" content="আন নূর প্রপার্টিজের ড্রিম সিটি আবাসন প্রকল্প। দক্ষিণ সানারপাড়, ডেমরা, ঢাকায় ১৩০৫ স্কয়ার ফিটের আধুনিক ফ্ল্যাট শেয়ার, ভূমিকম্প প্রতিরোধী প্রযুক্তি এবং সহজ কিস্তিতে নির্মাণ সুবিধা।">
+  <meta name="theme-color" content="#050811">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="ড্রিম সিটি | আন নূর প্রপার্টিজ — 3D Scrollytelling Experience">
+  <meta property="og:description" content="আধুনিক জীবন ও দ্বীনি পরিবেশ — স্বপ্নের নিরাপদ স্থায়ী ঠিকানা। ১৩০৫ স্কয়ার ফিট ফ্ল্যাট শেয়ার, দক্ষিণ সানারপাড়, ডেমরা, ঢাকা।">
+  <meta property="og:image" content="public/images/dream-city/islamic_villa_night.jpg">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="public/images/dream-city/an_noor_logo.svg">
+
+  <!-- Google Fonts (Hind Siliguri, Noto Serif Bengali, Noto Sans Bengali, Cormorant Garamond, Cinzel, Plus Jakarta Sans, Space Grotesk) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Hind+Siliguri:wght@300;400;500;600;700&family=Noto+Sans+Bengali:wght@300;400;500;600;700;800&family=Noto+Serif+Bengali:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+
+  <!-- FontAwesome 6 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- Lenis CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/lenis@1.1.18/dist/lenis.css">
+
+  <!-- Tailwind CSS Play CDN (with safe fallback) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    if (typeof tailwind !== 'undefined') {
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              deep: '#050811',
+              surface: '#0A0F1D',
+              gold: {
+                300: '#F5DE98',
+                400: '#E5C067',
+                500: '#D4AF37',
+                600: '#B89326',
+                700: '#917217'
+              }
+            },
+            fontFamily: {
+              bangla: ['Hind Siliguri', 'Noto Sans Bengali', 'SolaimanLipi', 'Kalpurush', 'Nirmala UI', 'sans-serif'],
+              serif: ['Cormorant Garamond', 'Noto Serif Bengali', 'Hind Siliguri', 'SolaimanLipi', 'Georgia', 'serif'],
+              display: ['Cinzel', 'Noto Serif Bengali', 'Hind Siliguri', 'SolaimanLipi', 'Georgia', 'serif'],
+              sans: ['Plus Jakarta Sans', 'Hind Siliguri', 'Noto Sans Bengali', 'SolaimanLipi', 'system-ui', 'sans-serif'],
+              mono: ['Space Grotesk', 'Hind Siliguri', 'Noto Sans Bengali', 'SolaimanLipi', 'monospace']
+            }
+          }
+        }
+      };
+    }
+  </script>
+
+  <!-- Master Scrollytelling Stylesheet -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="bg-[#050811] text-[#FAF8F5] antialiased">
+
+  <!-- Custom Magnetic Cursor Follower -->
+  <div id="custom-cursor-dot" class="custom-cursor-dot hidden md:block"></div>
+  <div id="custom-cursor-ring" class="custom-cursor-ring hidden md:block"></div>
+
+  <!-- Top Announcement Bar -->
+  <div class="border-b border-white/10 py-2 px-4 sm:px-6 lg:px-8 text-xs text-gray-300 bg-[#03050B]">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-3">
+      <div class="flex items-center gap-4 sm:gap-6 flex-wrap">
+        <a href="tel:01752522322" class="flex items-center gap-1.5 hover:text-gold-400 transition-colors">
+          <i class="fa-solid fa-phone text-gold-400 text-xs"></i>
+          <span class="num-font font-semibold">01752 522 322</span>
+        </a>
+        <a href="tel:01716489156" class="hidden sm:flex items-center gap-1.5 hover:text-gold-400 transition-colors">
+          <i class="fa-solid fa-phone text-gold-400 text-xs"></i>
+          <span class="num-font">01716 489 156</span>
+        </a>
+        <span class="hidden lg:flex items-center gap-1.5 text-gray-400">
+          <i class="fa-solid fa-location-dot text-gold-400 text-xs"></i>
+          <span>মারকাযুস সুন্নাহ [মাদ্রাসা] ঢাকা, মাতুয়াইল মেডিকেল বাস স্ট্যান্ডের উত্তর পাশে, ডেমরা</span>
+        </span>
+      </div>
+
+      <div class="flex items-center gap-3 sm:gap-6">
+        <span class="flex items-center gap-1.5 text-gold-400 font-bold text-xs">
+          <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+          <span>বর্তমানে সেভ ২৫,০০,০০০/- • ২০২৭–২০২৯</span>
+        </span>
+        <a href="#contact" class="hover:text-gold-400 transition-colors font-semibold flex items-center gap-1 text-xs">
+          <span>সাইট ভিজিট বুকিং</span>
+          <i class="fa-solid fa-arrow-right text-[10px]"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Luxury Navbar -->
+  <header id="main-nav" class="sticky top-0 left-0 w-full z-[9000] depth-nav py-3 px-4 sm:px-8 bg-[#050811]/90 backdrop-blur-md border-b border-white/10">
+    <div class="max-w-7xl mx-auto flex items-center justify-between gap-2 sm:gap-4">
+      
+      <!-- Brand Logo -->
+      <a href="#hero" class="header-brand flex items-center gap-2 sm:gap-3 group min-w-0">
+        <div class="header-logo-box w-8 h-8 sm:w-10 sm:h-10 rounded-xl bg-gold-500/10 border border-gold-500/40 p-1 flex items-center justify-center group-hover:scale-105 transition-transform shadow-md flex-shrink-0">
+          <img src="public/images/dream-city/an_noor_logo.svg" alt="An Noor" class="w-full h-full object-contain">
+        </div>
+        <div class="flex flex-col min-w-0">
+          <span class="header-brand-title text-sm sm:text-lg font-serif font-bold tracking-wider text-white group-hover:text-gold-400 transition-colors leading-tight">
+            AN NOOR
+          </span>
+          <span class="header-brand-sub text-[7px] sm:text-[9px] uppercase tracking-widest text-gold-400 -mt-0.5 font-semibold truncate">
+            PROPERTIES • DREAM CITY
+          </span>
+        </div>
+      </a>
+
+      <!-- Desktop Links -->
+      <nav class="desktop-nav items-center gap-6 text-xs font-semibold text-gray-300" aria-label="প্রধান নেভিগেশন">
+        <a href="#hero" class="hover:text-gold-400 transition-colors">হোম</a>
+        <a href="#overview" class="hover:text-gold-400 transition-colors">প্রকল্প পরিচিতি</a>
+        <a href="#safety" class="hover:text-gold-400 transition-colors">ভূমিকম্প সুরক্ষা</a>
+        <a href="#specs" class="hover:text-gold-400 transition-colors">১৩০৫ স্কয়ার ফিট ফ্ল্যাট</a>
+        <a href="#gallery" class="hover:text-gold-400 transition-colors">গ্যালারি</a>
+        <a href="#pricing" class="hover:text-gold-400 transition-colors">মূল্য ও কিস্তি</a>
+        <a href="#documents" class="hover:text-gold-400 transition-colors">জমির দলিল</a>
+        <a href="#contact" class="hover:text-gold-400 transition-colors">যোগাযোগ</a>
+      </nav>
+
+      <!-- Right CTAs & Mobile Toggle -->
+      <div class="header-cta-group flex-shrink-0">
+        <a href="https://wa.me/8801752522322?text=আসসালামু%20আলাইকুম,%20ড্রিম%20সিটি%20ফ্ল্যাট%20শেয়ার%20সম্পর্কে%20জানতে%20চাই।" target="_blank" rel="noopener noreferrer" class="header-wa-btn hidden sm:inline-flex">
+          <span class="header-wa-pulse" aria-hidden="true"></span>
+          <i class="fa-brands fa-whatsapp text-sm" aria-hidden="true"></i>
+          <span class="num-font">০১৭৫২ ৫২২ ৩২২</span>
+        </a>
+
+        <a href="#contact" class="header-book-btn">
+          <span class="header-book-icon" aria-hidden="true">
+            <i class="fa-solid fa-key"></i>
+          </span>
+          <span class="header-book-label">শেয়ার বুকিং</span>
+          <span class="header-book-arrow" aria-hidden="true">
+            <i class="fa-solid fa-arrow-right"></i>
+          </span>
+        </a>
+
+        <button
+          type="button"
+          id="mobile-nav-toggle"
+          class="mobile-nav-toggle lg:hidden"
+          aria-expanded="false"
+          aria-controls="mobile-nav-drawer"
+          aria-label="নেভিগেশন মেনু খুলুন">
+          <i class="fa-solid fa-bars mobile-nav-icon-open" aria-hidden="true"></i>
+          <i class="fa-solid fa-xmark mobile-nav-icon-close" aria-hidden="true"></i>
+        </button>
+      </div>
+
+    </div>
+
+    <!-- Mobile & Tablet Responsive Drawer -->
+    <nav id="mobile-nav-drawer" class="mobile-nav-drawer lg:hidden" aria-label="মোবাইল নেভিগেশন" hidden>
+      <div class="mobile-nav-links">
+        <a href="#hero" class="mobile-nav-link">হোম</a>
+        <a href="#overview" class="mobile-nav-link">প্রকল্প পরিচিতি</a>
+        <a href="#safety" class="mobile-nav-link">ভূমিকম্প সুরক্ষা</a>
+        <a href="#specs" class="mobile-nav-link">১৩০৫ স্কয়ার ফিট ফ্ল্যাট</a>
+        <a href="#gallery" class="mobile-nav-link">গ্যালারি</a>
+        <a href="#pricing" class="mobile-nav-link">মূল্য ও কিস্তি</a>
+        <a href="#documents" class="mobile-nav-link">জমির দলিল</a>
+        <a href="#contact" class="mobile-nav-link">যোগাযোগ</a>
+      </div>
+      <div class="mobile-nav-actions">
+        <a href="https://wa.me/8801752522322?text=আসসালামু%20আলাইকুম,%20ড্রিম%20সিটি%20ফ্ল্যাট%20শেয়ার%20সম্পর্কে%20জানতে%20চাই।" target="_blank" rel="noopener noreferrer" class="mobile-nav-wa">
+          <i class="fa-brands fa-whatsapp"></i>
+          <span class="num-font">হোয়াটসঅ্যাপ: ০১৭৫২ ৫২২ ৩২২</span>
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ==========================================================================
+         AWWWARDS-TIER SCROLLYTELLING SHOWCASE: Reference POUR / PLAY Interactive Deconstruction
+         Pinned Multi-Stage 3D Experience (DREAM -> SAFETY -> LIVING -> SAVINGS)
+         ========================================================================== -->
+        <section id="hero" class="relative w-full">
+      <div id="scrolly-container" class="scrolly-container relative w-full">
+        
+        <!-- Sticky Fullscreen Viewport -->
+        <div id="scrolly-stage" class="scrolly-stage sticky top-0 left-0 w-full flex items-center justify-center bg-[#050811] select-none">
+          
+          <!-- 1. Background Cinematic Backdrop & Canvas -->
+          <div class="absolute inset-0 z-0 overflow-hidden pointer-events-none">
+            <img src="public/images/dream-city/islamic_villa_night.jpg" alt="Dream City Night Ambient" class="w-full h-full object-cover opacity-15 filter blur-[2px] scale-105" />
+            <div class="absolute inset-0 bg-gradient-to-b from-[#050811]/90 via-[#050811]/75 to-[#050811]"></div>
+            
+            <!-- 3D Holographic Canvas (Ground Grid + Ambient Gold Particles + 3D Hologram) -->
+            <canvas id="scrolly-3d-canvas" class="absolute inset-0 w-full h-full"></canvas>
+          </div>
+
+          <!-- 2. Giant Morphing Background Typography (Reference: POUR / PLAY) -->
+          <div class="scrolly-bg-typo-wrap pointer-events-none">
+            <div id="typo-dream" class="giant-bg-word active">DREAM</div>
+            <div id="typo-safety" class="giant-bg-word">SAFETY</div>
+            <div id="typo-living" class="giant-bg-word">LIVING</div>
+            <div id="typo-savings" class="giant-bg-word">SAVINGS</div>
+          </div>
+
+          <!-- 3. Main 2-Column Balanced Layout Grid (Zero Overlap) -->
+          <div class="scrolly-grid relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-8 grid grid-cols-1 lg:grid-cols-12 gap-5 lg:gap-8 items-center">
+            
+            <!-- Left Column: Narrative Slides (Cols 1 to 5) -->
+            <div class="lg:col-span-5 relative flex flex-col justify-center pointer-events-auto">
+              
+              <!-- Slide 1: DREAM -->
+              <div id="narrative-1" class="scrolly-narrative-slide active">
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-gold-500/15 border border-gold-500/30 text-gold-300 text-xs font-semibold mb-3">
+                  <span class="w-1.5 h-1.5 rounded-full bg-gold-400 animate-pulse"></span>
+                  <span>01 / ভিশন ও স্থাপত্য</span>
+                </div>
+                <h2 class="text-2xl sm:text-4xl font-serif font-bold text-white leading-tight mb-3">
+                  আধুনিক জীবন ও <span class="gold-gradient-text">দ্বীনি পরিবেশ</span>
+                </h2>
+                <p class="text-xs sm:text-sm text-gray-300 leading-relaxed font-light mb-6">
+                  দক্ষিণ সানারপাড়, ডেমরায় একটি আন্তর্জাতিক মানের স্থাপত্য রূপকল্প—যেখানে আধুনিক নাগরিক সুবিধার সাথে সমন্বয় ঘটেছে প্রশান্তিময় দ্বীনি পরিবেশের।
+                </p>
+                <div class="flex flex-wrap items-center gap-3">
+                  <a href="#contact" class="btn-gold py-2.5 px-5 rounded-full text-xs uppercase tracking-wider font-bold">
+                    শেয়ার বুকিং
+                  </a>
+                  <a href="#overview" class="btn-ghost-gold py-2.5 px-4 rounded-full text-xs font-semibold">
+                    প্রকল্প পরিচিতি
+                  </a>
+                </div>
+              </div>
+
+              <!-- Slide 2: SAFETY -->
+              <div id="narrative-2" class="scrolly-narrative-slide">
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/15 border border-emerald-500/30 text-emerald-400 text-xs font-semibold mb-3">
+                  <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
+                  <span>02 / নিরাপত্তা প্রযুক্তি</span>
+                </div>
+                <h2 class="text-2xl sm:text-4xl font-serif font-bold text-white leading-tight mb-3">
+                  ভূমিকম্প প্রতিরোধী <span class="text-emerald-400">ডি-কনস্ট্রাকশন</span>
+                </h2>
+                <p class="text-xs sm:text-sm text-gray-300 leading-relaxed font-light mb-6">
+                  সিসমিক বেস আইসোলেশন ও সেন্ট্রাল শিয়ার কোর কাঠামো—যা উচ্চমাত্রার ভূমিকম্পেও প্রতিটি পরিবারকে দেবে সর্বোচ্চ নিরাপত্তা ও মানসিক প্রশান্তি।
+                </p>
+                <div class="flex flex-wrap items-center gap-3">
+                  <a href="#safety" class="btn-gold py-2.5 px-5 rounded-full text-xs uppercase tracking-wider font-bold">
+                    ৮টি নিরাপত্তা ফিচার
+                  </a>
+                  <button onclick="openLightbox('public/images/dream-city/legal_deed_document.svg', 'রেজিস্ট্রিকৃত জমির দলিল')" class="btn-ghost-gold py-2.5 px-4 rounded-full text-xs font-semibold">
+                    দলিল যাচাই
+                  </button>
+                </div>
+              </div>
+
+              <!-- Slide 3: LIVING -->
+              <div id="narrative-3" class="scrolly-narrative-slide">
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-gold-500/15 border border-gold-500/30 text-gold-300 text-xs font-semibold mb-3">
+                  <span class="w-1.5 h-1.5 rounded-full bg-gold-400 animate-pulse"></span>
+                  <span>03 / ফ্ল্যাট স্পেসিফিকেশন</span>
+                </div>
+                <h2 class="text-2xl sm:text-4xl font-serif font-bold text-white leading-tight mb-3">
+                  ১৩০৫ স্কয়ার ফিট <span class="gold-gradient-text">লাক্সারি লেআউট</span>
+                </h2>
+                <p class="text-xs sm:text-sm text-gray-300 leading-relaxed font-light mb-6">
+                  ৩টি সুপ্রশস্ত বেডরুম, ৩টি বাথরুম ও ২টি বারান্দা। আলো-বাতাসের সর্বোচ্চ প্রবাহ ও পরিবারিক গোপনীয়তা রক্ষায় নিখুঁত আর্কিটেকচার।
+                </p>
+                <div class="flex flex-wrap items-center gap-3">
+                  <button onclick="openLightbox('public/images/dream-city/floor_plan_3d.jpg', '১৩০৫ স্কয়ার ফিট ৩ডি ফ্লোর প্ল্যান')" class="btn-gold py-2.5 px-5 rounded-full text-xs uppercase tracking-wider font-bold">
+                    ৩ডি প্ল্যান জুম করুন
+                  </button>
+                  <a href="#gallery" class="btn-ghost-gold py-2.5 px-4 rounded-full text-xs font-semibold">
+                    গ্যালারি দেখুন
+                  </a>
+                </div>
+              </div>
+
+              <!-- Slide 4: SAVINGS -->
+              <div id="narrative-4" class="scrolly-narrative-slide">
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/15 border border-emerald-500/30 text-emerald-400 text-xs font-semibold mb-3">
+                  <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
+                  <span>04 / সরাসরি সাশ্রয়</span>
+                </div>
+                <h2 class="text-2xl sm:text-4xl font-serif font-bold text-white leading-tight mb-3">
+                  ডেভেলপার মুনাফা ছাড়া <span class="text-emerald-400">২৫ লাখ সেভ</span>
+                </h2>
+                <p class="text-xs sm:text-sm text-gray-300 leading-relaxed font-light mb-6">
+                  ১৭.৫ লাখ টাকায় জমির সাফ-কবলা দলিল এবং ধাপে ধাপে নির্মাণ খরচে মাত্র ৩৭.৫ লাখে ফ্ল্যাট—যেখানে বাজারে বর্তমান মূল্য ৬০-৬৫ লাখ টাকা।
+                </p>
+                <div class="flex flex-wrap items-center gap-3">
+                  <a href="#contact" class="btn-gold py-2.5 px-5 rounded-full text-xs uppercase tracking-wider font-bold">
+                    সাইট ভিজিট বুকিং
+                  </a>
+                  <a href="#pricing" class="btn-ghost-gold py-2.5 px-4 rounded-full text-xs font-semibold">
+                    খরচের বিস্তারিত
+                  </a>
+                </div>
+              </div>
+
+            </div>
+
+            <!-- Right Column: 3D Deconstruction Showcase (Cols 6 to 12) -->
+            <div class="lg:col-span-7 relative flex items-center justify-center pointer-events-auto">
+              
+              <div id="scrolly-central-visual" class="scrolly-central-visual relative w-full max-w-[540px] flex items-center justify-center">
+                
+                <!-- Stage Visual A: 3D Building & Deconstructed Layers -->
+                <div id="visual-building-assembly" class="relative w-full h-full flex items-center justify-center">
+                  
+                  <!-- Hero Interactive Architectural Carousel (Stage 1: Showcase) -->
+                  <div id="layer-building-full" class="absolute inset-0 flex items-center justify-center transition-all duration-700 ease-out">
+                    <div id="hero-carousel" class="hero-carousel" role="region" aria-roledescription="carousel" aria-label="ড্রিম সিটি স্থাপত্য ক্যারোসেল">
+
+                      <!-- Scroll-Snap Horizontal Track -->
+                      <div id="hero-carousel-track" class="hero-carousel-track" tabindex="0" role="group" aria-label="স্থাপত্য স্লাইডসমূহ">
+                        
+                        <!-- Slide 1 -->
+                        <div class="hero-carousel-slide" role="group" aria-roledescription="slide" aria-label="১ / ৫" data-marker-name="স্লাইড ১: গ্র্যান্ড ইসলামিক ফ্যাসাড" data-lightbox-src="public/images/dream-city/islamic_villa_night.jpg" data-lightbox-caption="ড্রিম সিটি — গ্র্যান্ড ইসলামিক আর্কিটেকচারাল ফ্যাসাড (রাতের দৃশ্য)">
+                          <img src="public/images/dream-city/islamic_villa_night.jpg" alt="ড্রিম সিটি গ্র্যান্ড ইসলামিক আর্কিটেকচারাল ফ্যাসাড" fetchpriority="high" class="hero-carousel-img" />
+                          <div class="hero-carousel-scrim"></div>
+                          <div class="hero-carousel-caption">
+                            <span class="hero-carousel-tag">প্রস্তাবিত স্থাপত্য রূপকল্প</span>
+                            <div class="hero-carousel-caption-row">
+                              <h3 class="hero-carousel-title">গ্র্যান্ড ইসলামিক আর্কিটেকচারাল ফ্যাসাড</h3>
+                              <span class="hero-carousel-meta num-font">1305 SQ FT • 3 BED</span>
+                            </div>
+                          </div>
+                        </div>
+
+                        <!-- Slide 2 -->
+                        <div class="hero-carousel-slide" role="group" aria-roledescription="slide" aria-label="২ / ৫" data-marker-name="স্লাইড ২: সূর্যাস্তে নান্দনিক ভিলা" data-lightbox-src="public/images/dream-city/islamic_villa_sunset.jpg" data-lightbox-caption="ড্রিম সিটি — সূর্যাস্তের আলোয় নান্দনিক বহিরঙ্গন">
+                          <img src="public/images/dream-city/islamic_villa_sunset.jpg" alt="সূর্যাস্তের আলোয় ড্রিম সিটি" loading="lazy" class="hero-carousel-img" />
+                          <div class="hero-carousel-scrim"></div>
+                          <div class="hero-carousel-caption">
+                            <span class="hero-carousel-tag">শান্তি ও দ্বীনি পরিবেশ</span>
+                            <div class="hero-carousel-caption-row">
+                              <h3 class="hero-carousel-title">সূর্যাস্তের আলোয় নান্দনিক বহিরঙ্গন</h3>
+                              <span class="hero-carousel-meta">দক্ষিণ সানারপাড়, ডেমরা</span>
+                            </div>
+                          </div>
+                        </div>
+
+                        <!-- Slide 3 -->
+                        <div class="hero-carousel-slide" role="group" aria-roledescription="slide" aria-label="৩ / ৫" data-marker-name="স্লাইড ৩: ইসলামিক মাশরাবিয়া" data-lightbox-src="public/images/dream-city/islamic_villa_mashrabiya.webp" data-lightbox-caption="ড্রিম সিটি — ইসলামিক মাশরাবিয়া ও প্রাইভেসি ফ্যাসাড">
+                          <img src="public/images/dream-city/islamic_villa_mashrabiya.webp" alt="ইসলামিক মাশরাবিয়া ফ্যাসাড" loading="lazy" class="hero-carousel-img" />
+                          <div class="hero-carousel-scrim"></div>
+                          <div class="hero-carousel-caption">
+                            <span class="hero-carousel-tag">আলো-বাতাস ও পর্দা</span>
+                            <div class="hero-carousel-caption-row">
+                              <h3 class="hero-carousel-title">ইসলামিক মাশরাবিয়া ও প্রাইভেসি জোন</h3>
+                              <span class="hero-carousel-meta num-font">SEISMIC SAFE • M40</span>
+                            </div>
+                          </div>
+                        </div>
+
+                        <!-- Slide 4 -->
+                        <div class="hero-carousel-slide" role="group" aria-roledescription="slide" aria-label="৪ / ৫" data-marker-name="স্লাইড ৪: ৩ডি ফ্লোর প্ল্যান" data-lightbox-src="public/images/dream-city/floor_plan_3d.jpg" data-lightbox-caption="ড্রিম সিটি — ১৩০৫ স্কয়ার ফিটের থ্রিডি আইসোমেট্রিক ফ্লোর প্ল্যান">
+                          <img src="public/images/dream-city/floor_plan_3d.jpg" alt="১৩০৫ স্কয়ার ফিট ৩ডি ফ্লোর প্ল্যান" loading="lazy" class="hero-carousel-img" />
+                          <div class="hero-carousel-scrim"></div>
+                          <div class="hero-carousel-caption">
+                            <span class="hero-carousel-tag">৩ডি আইসোমেট্রিক লেআউট</span>
+                            <div class="hero-carousel-caption-row">
+                              <h3 class="hero-carousel-title">১৩০৫ বর্গফুট • ৩ বেড • ৩ বাথ • ২ বারান্দা</h3>
+                              <span class="hero-carousel-meta">২০' ও ১২' প্রশস্ত রাস্তা</span>
+                            </div>
+                          </div>
+                        </div>
+
+                        <!-- Slide 5 -->
+                        <div class="hero-carousel-slide" role="group" aria-roledescription="slide" aria-label="৫ / ৫" data-marker-name="স্লাইড ৫: লাক্সারি ড্রয়িং ও ডাইনিং" data-lightbox-src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1800&q=85" data-lightbox-caption="ড্রিম সিটি — সুসজ্জিত ড্রয়িং ও ডাইনিং হল">
+                          <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1200&q=80" alt="সুসজ্জিত ড্রয়িং ও ডাইনিং হল" loading="lazy" class="hero-carousel-img" />
+                          <div class="hero-carousel-scrim"></div>
+                          <div class="hero-carousel-caption">
+                            <span class="hero-carousel-tag">সরাসরি ২৫ লাখ সেভ</span>
+                            <div class="hero-carousel-caption-row">
+                              <h3 class="hero-carousel-title">সুসজ্জিত ড্রয়িং ও পারিবারিক লিভিং হল</h3>
+                              <span class="hero-carousel-meta num-font">মোট খরচ ৳৩৭.৫ লাখ</span>
+                            </div>
+                          </div>
+                        </div>
+
+                      </div>
+
+                      <!-- Auto-Advance Progress Line -->
+                      <div class="hero-carousel-progress-wrap" aria-hidden="true">
+                        <div id="hero-carousel-progress" class="hero-carousel-progress-bar"></div>
+                      </div>
+
+                      <!-- Live Polite Status Announcement -->
+                      <p id="hero-carousel-status" class="visually-hidden" role="status" aria-live="polite"></p>
+
+                      <!-- Marker Dots / Pill Navigation -->
+                      <nav id="hero-carousel-markers" class="hero-carousel-markers" aria-label="স্লাইড নির্বাচন করুন"></nav>
+
+                    </div>
+                  </div>
+
+                  <!-- Deconstruction Exploded Elements (Stage 2: Explode) -->
+                  <div id="layer-building-exploded" class="absolute inset-0 flex items-center justify-center pointer-events-none opacity-0 transition-all duration-700" style="display: none;">
+                    
+                    <!-- Left Mashrabiya Facade Wing (slides left) -->
+                    <div id="exploded-wing-left" class="exploded-wing-card exploded-wing-left absolute rounded-2xl overflow-hidden border border-gold-500/50 shadow-2xl transition-transform duration-500 bg-[#0B1020]/90 backdrop-blur-md">
+                      <img src="public/images/dream-city/islamic_villa_mashrabiya.webp" alt="Islamic Mashrabiya Left Wing" class="w-full h-full object-cover opacity-85">
+                      <div class="absolute inset-0 bg-gradient-to-t from-black/85 to-transparent"></div>
+                      <div class="absolute bottom-2 left-2 right-2 text-center">
+                        <span class="text-[9px] text-gold-400 font-bold uppercase">ইসলামিক মাশরাবিয়া ফ্যাসাড</span>
+                      </div>
+                    </div>
+
+                    <!-- Right Mashrabiya Facade Wing (slides right) -->
+                    <div id="exploded-wing-right" class="exploded-wing-card exploded-wing-right absolute rounded-2xl overflow-hidden border border-gold-500/50 shadow-2xl transition-transform duration-500 bg-[#0B1020]/90 backdrop-blur-md">
+                      <img src="public/images/dream-city/islamic_villa_sunset.jpg" alt="Islamic Mashrabiya Right Wing" class="w-full h-full object-cover opacity-85">
+                      <div class="absolute inset-0 bg-gradient-to-t from-black/85 to-transparent"></div>
+                      <div class="absolute bottom-2 left-2 right-2 text-center">
+                        <span class="text-[9px] text-gold-400 font-bold uppercase">বায়ু চলাচল ও প্রাইভেসি জোন</span>
+                      </div>
+                    </div>
+
+                    <!-- Center Structural Core: Reinforced Shear Wall & Elevator Shaft -->
+                    <div id="exploded-core" class="exploded-core-card relative z-20 rounded-2xl border-2 border-gold-400 bg-gradient-to-b from-[#11182E]/95 to-[#060913]/95 shadow-2xl flex flex-col items-center justify-between p-3.5 backdrop-blur-lg">
+                      <div class="w-full text-center border-b border-gold-500/30 pb-2">
+                        <span class="text-[9px] font-bold uppercase text-gold-300 tracking-wider">সেন্ট্রাল কোর</span>
+                        <h4 class="text-xs font-bold text-white">রিইনফোর্সড শিয়ার ওয়াল</h4>
+                      </div>
+
+                      <div class="flex flex-col items-center gap-2 my-auto">
+                        <div class="w-12 h-12 rounded-full bg-gold-500/20 border border-gold-400 flex items-center justify-center animate-pulse">
+                          <i class="fa-solid fa-shield-halved text-gold-400 text-lg"></i>
+                        </div>
+                        <span class="text-[10px] text-center text-gray-300 font-medium">M40 গ্রেড কংক্রিট ও উচ্চমাত্রার ভূমিকম্প শোষণ</span>
+                      </div>
+
+                      <div class="w-full text-center border-t border-gold-500/30 pt-1.5 text-[9px] text-emerald-400 font-mono font-semibold">
+                        SEISMIC GRADE 72 STEEL
+                      </div>
+                    </div>
+
+                    <!-- Top Roof Parapet & Solar Pergola (lifts up) -->
+                    <div id="exploded-roof" class="absolute top-[2%] z-30 px-4 py-2 rounded-xl bg-gold-500/20 border border-gold-400/60 backdrop-blur-md text-center transition-transform duration-500 shadow-xl">
+                      <span class="text-[10px] font-bold text-gold-300 flex items-center gap-1.5">
+                        <i class="fa-solid fa-solar-panel text-gold-400"></i>
+                        <span>ছাদবাগান ও সোলার পারগোলা স্পেস</span>
+                      </span>
+                    </div>
+
+                    <!-- Bottom Foundation Base Isolation Dampener (moves down) -->
+                    <div id="exploded-base" class="absolute bottom-[2%] z-30 px-5 py-2.5 rounded-2xl bg-[#0F172A] border border-emerald-500/60 shadow-2xl flex items-center gap-3 transition-transform duration-500">
+                      <span class="w-3 h-3 rounded-full bg-emerald-400 animate-ping"></span>
+                      <div class="text-left">
+                        <span class="text-[10px] font-bold text-emerald-400 uppercase tracking-wider block">সিসমিক বেস আইসোলেশন</span>
+                        <span class="text-[9px] text-gray-300">মাটির ভূকম্পন সরাসরি ভবনে পৌঁছাতে বাধা দেয়</span>
+                      </div>
+                    </div>
+
+                    <!-- 4 Interactive Deconstruction Pins (Pointer Badges) -->
+                    <div class="deconstruction-pin exploded-pin-1" style="pointer-events: auto;" onclick="openLightbox('public/images/dream-city/islamic_villa_sunset.jpg', 'ভূমিকম্প সহনশীল ছাদ ও গার্ডেন')">
+                      <span class="pin-dot"></span>
+                      <span class="text-[10px] sm:text-[11px] font-semibold text-white">সোলার রুফটপ গার্ডেন</span>
+                    </div>
+
+                    <div class="deconstruction-pin exploded-pin-2" style="pointer-events: auto;" onclick="openLightbox('public/images/dream-city/islamic_villa_mashrabiya.webp', 'ইসলামিক আর্কিটেকচারাল ফ্যাসাড')">
+                      <span class="pin-dot"></span>
+                      <span class="text-[10px] sm:text-[11px] font-semibold text-white">ইসলামিক মাশরাবিয়া স্ক্রিন</span>
+                    </div>
+
+                    <div class="deconstruction-pin exploded-pin-3" style="pointer-events: auto;" onclick="openLightbox('public/images/dream-city/floor_plan_3d.jpg', '১৩০৫ স্কয়ার ফিট ফ্লোর প্লেট')">
+                      <span class="pin-dot"></span>
+                      <span class="text-[10px] sm:text-[11px] font-semibold text-gold-300">১৩০৫ স্কয়ার ফিট ইউনিট</span>
+                    </div>
+
+                    <div class="deconstruction-pin exploded-pin-4" style="pointer-events: auto;" onclick="openLightbox('public/images/dream-city/legal_deed_document.svg', 'রেজিস্ট্রিকৃত নির্ভেজাল জমি')">
+                      <span class="pin-dot"></span>
+                      <span class="text-[10px] sm:text-[11px] font-semibold text-emerald-400">সাফ-কবলা রেজিস্ট্রি</span>
+                    </div>
+
+                  </div>
+
+                </div>
+
+                <!-- Stage Visual B: 3D Isometric Floor Plan (Stage 3: Morph to Unit) -->
+                <div id="layer-floorplan-3d" class="absolute inset-0 flex items-center justify-center opacity-0 pointer-events-none transition-all duration-700 ease-out" style="display: none;">
+                  <div class="scrolly-stage-card relative w-full max-w-[460px] rounded-3xl overflow-hidden shadow-2xl border-2 border-gold-500/50 bg-[#0A0F1D] group cursor-pointer" onclick="openLightbox('public/images/dream-city/floor_plan_3d.jpg', 'ড্রিম সিটি — ১৩০৫ স্কয়ার ফিটের থ্রিডি আইসোমেট্রিক ফ্লোর প্ল্যান')">
+                    <img src="public/images/dream-city/floor_plan_3d.jpg" alt="3D Floor Plan Isometric" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-transparent to-transparent"></div>
+                    
+                    <div class="absolute top-4 left-4">
+                      <span class="px-3 py-1 rounded-full bg-gold-500 text-navy-950 font-bold text-[10px] uppercase tracking-wider shadow-lg">
+                        ৩ডি আইসোমেট্রিক লেআউট
+                      </span>
+                    </div>
+
+                    <div class="absolute bottom-4 left-4 right-4 p-3 rounded-xl bg-black/60 backdrop-blur-md border border-white/10 flex items-center justify-between">
+                      <div>
+                        <h4 class="text-xs font-bold text-white">১৩০৫ স্কয়ার ফিট • ৩ বেড • ৩ বাথ • ২ বারান্দা</h4>
+                        <p class="text-[10px] text-gray-300">খোলামেলা ড্রয়িং, ডাইনিং ও মডার্ন এল-আকৃতির কিচেন</p>
+                      </div>
+                      <span class="text-xs text-gold-400 font-bold flex items-center gap-1">
+                        <i class="fa-solid fa-expand"></i> জুম
+                      </span>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Stage Visual C: Financial Direct Savings Medal (Stage 4: Conversion Finale) -->
+                <div id="layer-savings-card" class="absolute inset-0 flex items-center justify-center opacity-0 pointer-events-none transition-all duration-700 ease-out" style="display: none;">
+                  <div class="relative w-full max-w-[440px] p-5 sm:p-7 rounded-3xl glass-panel-gold border-2 border-gold-400 shadow-2xl text-center">
+                    
+                    <div class="w-14 h-14 rounded-full bg-gold-500/20 border border-gold-400 flex items-center justify-center mx-auto mb-3 shadow-xl">
+                      <i class="fa-solid fa-trophy text-gold-400 text-xl animate-bounce"></i>
+                    </div>
+
+                    <span class="px-4 py-1 rounded-full bg-emerald-500/20 border border-emerald-500/40 text-emerald-400 text-[10px] font-bold uppercase tracking-wider inline-block mb-2">
+                      সরাসরি আর্থিক সাশ্রয়
+                    </span>
+
+                    <h3 class="text-xl sm:text-2xl font-serif font-bold text-white mb-2">
+                      <span class="num-font">২৫,০০,০০০/-</span> টাকা সেভ
+                    </h3>
+
+                    <div class="space-y-1.5 text-xs text-left bg-white/[0.04] p-3 rounded-2xl border border-white/10 mb-4">
+                      <div class="flex justify-between text-gray-300">
+                        <span>জমির সাফ-কবলা শেয়ার:</span>
+                        <span class="font-bold text-gold-400 num-font">১৭,৫০,০০০/-</span>
+                      </div>
+                      <div class="flex justify-between text-gray-300">
+                        <span>ধাপে ধাপে সম্ভাব্য নির্মাণ:</span>
+                        <span class="font-bold text-white num-font">২০,০০,০০০/-</span>
+                      </div>
+                      <div class="flex justify-between text-emerald-400 font-bold border-t border-white/10 pt-1">
+                        <span>আপনার সম্ভাব্য মোট খরচ:</span>
+                        <span class="num-font">৩৭,৫০,০০০/-</span>
+                      </div>
+                      <div class="flex justify-between text-gray-400 text-[10px]">
+                        <span>রেডি ফ্ল্যাটের বর্তমান বাজারদর:</span>
+                        <span class="line-through text-red-400"><span class="num-font">৬০ – ৬৫</span> লাখ</span>
+                      </div>
+                    </div>
+
+                    <a href="#contact" class="btn-gold w-full py-2.5 rounded-full text-xs font-bold uppercase tracking-wider text-navy-950 shadow-xl">
+                      <span>এখনই বুকিং নিশ্চিত করুন</span>
+                      <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+
+                  </div>
+                </div>
+
+              </div>
+
+            </div>
+
+          </div>
+
+          <!-- 4. Interactive Live Demo Controls & Scroll Hint -->
+          <div class="scrolly-demo-bar z-30 flex items-center justify-center gap-3">
+            <button id="toggle-explode-demo" class="px-4 py-1.5 rounded-full bg-gold-500/20 hover:bg-gold-500/30 border border-gold-400 text-gold-300 text-xs font-bold flex items-center gap-2 cursor-pointer shadow-lg backdrop-blur-md transition-all">
+              <i class="fa-solid fa-play text-gold-400 text-xs" id="demo-btn-icon"></i>
+              <span id="demo-btn-text">৩ডি এক্সপ্লোড প্রিভিউ</span>
+            </button>
+            <div class="hidden sm:flex items-center gap-1.5 text-[10px] uppercase tracking-widest text-gray-400 font-mono">
+              <span>বা স্ক্রল করুন</span>
+              <i class="fa-solid fa-arrow-down text-gold-400 animate-bounce"></i>
+            </div>
+          </div>
+
+          <!-- 5. Right Scroller Navigation / Stage Switcher -->
+          <div class="hidden xl:flex flex-col gap-2.5 absolute right-6 top-1/2 -translate-y-1/2 z-30">
+            <button data-goto-stage="1" class="scrolly-stage-indicator active">
+              <span class="stage-num">01</span>
+              <span class="stage-name">DREAM</span>
+            </button>
+            <button data-goto-stage="2" class="scrolly-stage-indicator">
+              <span class="stage-num">02</span>
+              <span class="stage-name">SAFETY</span>
+            </button>
+            <button data-goto-stage="3" class="scrolly-stage-indicator">
+              <span class="stage-num">03</span>
+              <span class="stage-name">LIVING</span>
+            </button>
+            <button data-goto-stage="4" class="scrolly-stage-indicator">
+              <span class="stage-num">04</span>
+              <span class="stage-name">SAVINGS</span>
+            </button>
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- Merged Overview & Vision Band inside Hero -->
+      <div id="overview" class="py-12 sm:py-16 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+        
+        <!-- Left Image -->
+        <div class="lg:col-span-5 relative">
+          <div class="relative h-[420px] sm:h-[480px] rounded-3xl overflow-hidden shadow-2xl border border-white/10 group cursor-pointer" onclick="openLightbox('public/images/dream-city/islamic_villa_sunset.jpg', 'ড্রিম সিটি — প্রস্তাবিত স্থাপত্য নকশা (সূর্যাস্ত ভিউ)')">
+            <img
+              src="public/images/dream-city/islamic_villa_sunset.jpg"
+              alt="Dream City Proposed Architectural Design"
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+              loading="lazy"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-transparent to-transparent"></div>
+            
+            <div class="absolute top-4 left-4">
+              <span class="px-3 py-1 rounded-full bg-gold-500 text-navy-950 font-bold text-[10px] uppercase tracking-wider shadow-lg">
+                প্রস্তাবিত স্থাপত্য নকশা
+              </span>
+            </div>
+
+            <div class="absolute bottom-4 left-4 right-4 p-4 glass-panel rounded-2xl border border-gold-500/30">
+              <p class="text-xs text-gold-300 font-semibold flex items-center gap-1.5">
+                <i class="fa-solid fa-location-dot text-gold-400"></i>
+                <span>দক্ষিণ সানারপাড়, ডেমরা, ঢাকা (সানারপাড়/সাইনবোর্ড বাস স্টেশন থেকে মাত্র ৫ মিনিট)</span>
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Content -->
+        <div class="lg:col-span-7 space-y-6">
+          <div>
+            <span class="pill-badge mb-3">প্রকল্পের দর্শন ও ভিশন</span>
+            <h2 class="text-2xl sm:text-4xl font-serif font-bold text-white tracking-tight mb-3">
+              শান্তি, আস্থা ও দ্বীনি মূল্যবোধের নিরাপদ আবাসন
+            </h2>
+            <p class="text-xs sm:text-sm text-gold-400 font-medium">
+              দক্ষিণ সানারপাড়, ডেমরা, ঢাকা (সানারপাড়/সাইনবোর্ড বাস স্টেশন থেকে মাত্র ৫ মিনিটের দূরত্ব)
+            </p>
+          </div>
+
+          <div class="space-y-4 text-xs sm:text-sm text-gray-300 leading-relaxed font-light">
+            <p>
+              শান্তি, আস্থা, নৈতিকতা ও দ্বীনি পরিবেশ গড়ার লক্ষ্যে কিছু সমমনা, সৎ, নীতিবান ও দ্বীনি মূল্যবোধসম্পন্ন মানুষ এবং উদীয়মান ও সচেতন আলেমদের নেতৃত্বে গড়ে ওঠা একটি কল্যাণময় আবাসন প্রকল্প।
+            </p>
+            <p>
+              এটি শুধু চার দেয়ালের কাঠামো নয়—এটি পরিবারের নিরাপত্তা, প্রশান্তি, নৈতিকতার শিক্ষা ও ভবিষ্যৎ প্রজন্মের জন্য একটি স্থায়ী আশ্রয়। ১০০% নিরঙ্কুশ জমিতে স্বচ্ছ প্রক্রিয়ায় কাজের অগ্রগতি অনুযায়ী ধাপে ধাপে কিস্তিতে গড়ে উঠছে এই অনন্য প্রকল্প।
+            </p>
+          </div>
+
+          <!-- Highlight Quote Box -->
+          <div class="p-5 rounded-2xl border-l-4 border-gold-500 bg-gold-500/[0.05] border border-gold-500/20">
+            <p class="text-xs sm:text-sm italic font-serif text-gold-300 leading-relaxed">
+              “নিজস্ব আবাসন শুধু একটি ঠিকানা নয় এটি পরিবারের নিরাপত্তা, প্রশান্তি ও ভবিষ্যৎ প্রজন্মের জন্য একটি স্থায়ী আশ্রয়।”
+            </p>
+          </div>
+
+          <!-- Numerical Statistics Grid -->
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-3.5 pt-2">
+            <div class="p-3.5 rounded-2xl bg-white/[0.02] border border-white/10 text-center">
+              <span class="text-xl sm:text-2xl font-serif font-bold text-gold-400 block"><span class="num-font">১৩০৫</span></span>
+              <span class="text-[11px] text-gray-400">স্কয়ার ফিট ফ্ল্যাট</span>
+            </div>
+            <div class="p-3.5 rounded-2xl bg-white/[0.02] border border-white/10 text-center">
+              <span class="text-xl sm:text-2xl font-serif font-bold text-white block"><span class="num-font">৳৩৭.৫</span> লাখ</span>
+              <span class="text-[11px] text-gray-400">মোট সম্ভাব্য খরচ</span>
+            </div>
+            <div class="p-3.5 rounded-2xl bg-white/[0.02] border border-white/10 text-center">
+              <span class="text-xl sm:text-2xl font-serif font-bold text-emerald-400 block"><span class="num-font">৳২৫</span> লাখ</span>
+              <span class="text-[11px] text-gray-400">বর্তমানে সেভ</span>
+            </div>
+            <div class="p-3.5 rounded-2xl bg-white/[0.02] border border-white/10 text-center">
+              <span class="text-xl sm:text-2xl font-serif font-bold text-gold-400 block"><span class="num-font">২০২৯</span> সাল</span>
+              <span class="text-[11px] text-gray-400">হস্তান্তরের সময়</span>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+    </section>
+
+    <!-- ==========================================================================
+         SECTION 2: Structural & Earthquake Safety (ভূমিকম্প প্রতিরোধে আধুনিক সুরক্ষা ব্যবস্থা)
+         ========================================================================== -->
+    <section id="safety" class="py-20 bg-[#070B14] border-y border-white/10">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="text-center max-w-3xl mx-auto mb-12">
+          <span class="pill-badge mb-2.5">কাঠামোগত স্থায়িত্ব ও নিরাপত্তা</span>
+          <h2 class="text-2xl sm:text-4xl font-serif font-bold text-white tracking-tight mb-2">
+            ভূমিকম্প প্রতিরোধে আধুনিক সুরক্ষা ব্যবস্থা
+          </h2>
+          <p class="text-gray-400 text-xs sm:text-sm leading-relaxed">
+            উন্নত প্রকৌশলবিদ্যা ও বিশ্বমানের নির্মাণ প্রযুক্তির সমন্বয়ে সর্বোচ্চ ভূমিকম্প সহনশীলতা ও নাগরিক সুযোগ-সুবিধা নিশ্চিতকরণ।
+          </p>
+        </div>
+
+        <!-- 8 Structural Safety & Amenity Cards Grid -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5">
+          
+          <div class="p-5 rounded-2xl bg-[#0A0F1D] border border-white/10 hover:border-gold-500/40 transition-all shadow-lg flex flex-col justify-between">
+            <div>
+              <div class="w-10 h-10 rounded-xl bg-gold-500/10 border border-gold-500/30 text-gold-400 flex items-center justify-center text-lg mb-4">
+                <i class="fa-solid fa-shield-halved"></i>
+              </div>
+              <h3 class="text-base font-bold text-white mb-2">রিইনফোর্সড শিয়ার ওয়াল</h3>
+              <p class="text-xs text-gray-400 leading-relaxed font-light mb-4">
+                বিশেষ শিয়ার ওয়াল ও স্ট্রাকচারাল ডিজাইন ভূমিকম্পের তীব্র পার্শ্বীয় চাপ সফলভাবে প্রতিরোধ করে ভবনের সর্বোচ্চ স্থায়িত্ব নিশ্চিত করে।
+              </p>
+            </div>
+            <span class="text-[10px] text-gold-400 font-semibold px-2 py-0.5 rounded bg-gold-500/10 w-fit">৯.০+ রিখটার সহনশীল</span>
+          </div>
+
+          <div class="p-5 rounded-2xl bg-[#0A0F1D] border border-white/10 hover:border-gold-500/40 transition-all shadow-lg flex flex-col justify-between">
+            <div>
+              <div class="w-10 h-10 rounded-xl bg-gold-500/10 border border-gold-500/30 text-gold-400 flex items-center justify-center text-lg mb-4">
+                <i class="fa-solid fa-water-ladder"></i>
+              </div>
+              <h3 class="text-base font-bold text-white mb-2">বেস আইসোলেশন প্রযুক্তি</h3>
+              <p class="text-xs text-gray-400 leading-relaxed font-light mb-4">
+                উন্নত বেস আইসোলেটর সিস্টেম ভূমিকম্পের কম্পন ও ধাক্কাকে শোষণ করে ভবনের ওপর প্রভাব কমিয়ে বাসিন্দাদের সর্বোচ্চ নিরাপত্তা দেয়।
+              </p>
+            </div>
+            <span class="text-[10px] text-gold-400 font-semibold px-2 py-0.5 rounded bg-gold-500/10 w-fit">শক-অ্যাবজরবিং প্রযুক্তি</span>
+          </div>
+
+          <div class="p-5 rounded-2xl bg-[#0A0F1D] border border-white/10 hover:border-gold-500/40 transition-all shadow-lg flex flex-col justify-between">
+            <div>
+              <div class="w-10 h-10 rounded-xl bg-gold-500/10 border border-gold-500/30 text-gold-400 flex items-center justify-center text-lg mb-4">
+                <i class="fa-solid fa-elevator"></i>
+              </div>
+              <h3 class="text-base font-bold text-white mb-2">২৪ ঘণ্টা লিফট সুবিধা</h3>
+              <p class="text-xs text-gray-400 leading-relaxed font-light mb-4">
+                আধুনিক ও দ্রুতগতির নিরবচ্ছিন্ন লিফট সুবিধা, যা ভবনের প্রতিটি তলায় দিন-রাত সহজ ও দ্রুত যাতায়াত নিশ্চিত করে।
+              </p>
+            </div>
+            <span class="text-[10px] text-emerald-400 font-semibold px-2 py-0.5 rounded bg-emerald-500/10 w-fit">২৪/৭ সচল স্ট্যান্ডবাই</span>
+          </div>
+
+          <div class="p-5 rounded-2xl bg-[#0A0F1D] border border-white/10 hover:border-gold-500/40 transition-all shadow-lg flex flex-col justify-between">
+            <div>
+              <div class="w-10 h-10 rounded-xl bg-gold-500/10 border border-gold-500/30 text-gold-400 flex items-center justify-center text-lg mb-4">
+                <i class="fa-solid fa-bolt"></i>
+              </div>
+              <h3 class="text-base font-bold text-white mb-2">ফুল জেনারেটর ব্যাকআপ</h3>
+              <p class="text-xs text-gray-400 leading-relaxed font-light mb-4">
+                লোডশেডিং এর সময়েও লিফট, পানির পাম্প ও সার্বিক বিদ্যুৎ সরবরাহের জন্য শক্তিশালী হেভি-ডিউটি ব্যাকআপ জেনারেটর।
+              </p>
+            </div>
+            <span class="text-[10px] text-emerald-400 font-semibold px-2 py-0.5 rounded bg-emerald-500/10 w-fit">অটো সুইচিং ব্যাকআপ</span>
+          </div>
+
+          <div class="p-5 rounded-2xl bg-[#0A0F1D] border border-white/10 hover:border-gold-500/40 transition-all shadow-lg flex flex-col justify-between">
+            <div>
+              <div class="w-10 h-10 rounded-xl bg-gold-500/10 border border-gold-500/30 text-gold-400 flex items-center justify-center text-lg mb-4">
+                <i class="fa-solid fa-solar-panel"></i>
+              </div>
+              <h3 class="text-base font-bold text-white mb-2">সৌরবিদ্যুৎ ব্যবস্থা</h3>
+              <p class="text-xs text-gray-400 leading-relaxed font-light mb-4">
+                রুফটপে পরিবেশবান্ধব সৌরবিদ্যুৎ গ্রিড, যা কমন এলাকার বিদ্যুৎ খরচ ব্যাপকভাবে সাশ্রয় করে পরিবেশবান্ধব জীবন নিশ্চিত করে।
+              </p>
+            </div>
+            <span class="text-[10px] text-gold-400 font-semibold px-2 py-0.5 rounded bg-gold-500/10 w-fit">গ্রিন এনার্জি ও বিদ্যুৎ সাশ্রয়</span>
+          </div>
+
+          <div class="p-5 rounded-2xl bg-[#0A0F1D] border border-white/10 hover:border-gold-500/40 transition-all shadow-lg flex flex-col justify-between">
+            <div>
+              <div class="w-10 h-10 rounded-xl bg-gold-500/10 border border-gold-500/30 text-gold-400 flex items-center justify-center text-lg mb-4">
+                <i class="fa-solid fa-user-shield"></i>
+              </div>
+              <h3 class="text-base font-bold text-white mb-2">২৪ ঘণ্টা দারোয়ান ও গার্ড</h3>
+              <p class="text-xs text-gray-400 leading-relaxed font-light mb-4">
+                ভবনের মূল ফটকে সার্বক্ষণিক দায়িত্বপ্রাপ্ত দারোয়ান ও সার্বিক নজরদারি ব্যবস্থা, পরিবারের নিশ্চিন্ত জীবনযাপন নিশ্চিত করে।
+              </p>
+            </div>
+            <span class="text-[10px] text-emerald-400 font-semibold px-2 py-0.5 rounded bg-emerald-500/10 w-fit">১০০% নিরাপদ পরিবার</span>
+          </div>
+
+          <div class="p-5 rounded-2xl bg-[#0A0F1D] border border-white/10 hover:border-gold-500/40 transition-all shadow-lg flex flex-col justify-between">
+            <div>
+              <div class="w-10 h-10 rounded-xl bg-gold-500/10 border border-gold-500/30 text-gold-400 flex items-center justify-center text-lg mb-4">
+                <i class="fa-solid fa-square-parking"></i>
+              </div>
+              <h3 class="text-base font-bold text-white mb-2">বেজমেন্ট কার পার্কিং (B1)</h3>
+              <p class="text-xs text-gray-400 leading-relaxed font-light mb-4">
+                গাড়ির নিরাপদ পার্কিং নিশ্চিত করতে প্রশস্ত ড্রাইভওয়ে ও পর্যাপ্ত আলো-বাতাসসমৃদ্ধ সুসজ্জিত আন্ডারগ্রাউন্ড বেজমেন্ট কার পার্কিং।
+              </p>
+            </div>
+            <span class="text-[10px] text-gold-400 font-semibold px-2 py-0.5 rounded bg-gold-500/10 w-fit">সুপ্রশস্ত ড্রাইভওয়ে</span>
+          </div>
+
+          <div class="p-5 rounded-2xl bg-[#0A0F1D] border border-white/10 hover:border-gold-500/40 transition-all shadow-lg flex flex-col justify-between">
+            <div>
+              <div class="w-10 h-10 rounded-xl bg-gold-500/10 border border-gold-500/30 text-gold-400 flex items-center justify-center text-lg mb-4">
+                <i class="fa-solid fa-road"></i>
+              </div>
+              <h3 class="text-base font-bold text-white mb-2">প্রশস্ত রাস্তা ও ৩০' খাল</h3>
+              <p class="text-xs text-gray-400 leading-relaxed font-light mb-4">
+                প্লটের দুই পাশে ২০ ফুট ও ১২ ফুট চওড়া রাস্তা এবং অপর পাশে ৩০ ফুট সরকারি খাল থাকায় উন্মুক্ত প্রাকৃতিক বাতাস সর্বদা বিদ্যমান।
+              </p>
+            </div>
+            <span class="text-[10px] text-emerald-400 font-semibold px-2 py-0.5 rounded bg-emerald-500/10 w-fit">উন্মুক্ত আলো-বাতাস</span>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         SECTION 3: 1,305 Sq. Ft. Flat Specifications & 3D Master Floor Plan
+         ========================================================================== -->
+    <section id="specs" class="py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-3xl mx-auto mb-14">
+        <span class="pill-badge mb-3">ফ্ল্যাটের বিবরণ</span>
+        <h2 class="text-2xl sm:text-4xl font-serif font-bold text-white tracking-tight mb-3">
+          ১৩০৫ স্কয়ার ফিটের আধুনিক ফ্ল্যাট শেয়ার
+        </h2>
+        <p class="text-gray-400 text-xs sm:text-sm leading-relaxed">
+          পর্যাপ্ত প্রাকৃতিক আলো, খোলামেলা বাতাস এবং পারিবারিক গোপনীয়তা ও দ্বীনি মূল্যবোধের পূর্ণাঙ্গ সমন্বয়ে রচিত স্থাপত্যশৈলী।
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+        
+        <!-- Left: Interactive 3D Floor Plan Viewer -->
+        <div class="lg:col-span-6 space-y-4">
+          <div class="glass-panel-gold rounded-3xl p-5 border border-gold-500/30 shadow-2xl relative overflow-hidden">
+            <div class="flex items-center justify-between pb-3 mb-3 border-b border-white/10">
+              <span class="text-xs font-bold uppercase tracking-wider text-gold-400 flex items-center gap-1.5">
+                <i class="fa-solid fa-cube"></i>
+                <span>ত্রিমাত্রিক (3D) ফ্লোর প্ল্যান</span>
+              </span>
+              <span class="text-[11px] text-gray-400">১৩০৫ স্কয়ার ফিট লেআউট</span>
+            </div>
+
+            <!-- Floor Plan Image -->
+            <div class="relative rounded-2xl overflow-hidden bg-navy-950 border border-white/10 cursor-pointer group" onclick="openLightbox('public/images/dream-city/floor_plan_3d.jpg', 'ড্রিম সিটি — ১৩০৫ স্কয়ার ফিটের থ্রিডি আইসোমেট্রিক ফ্লোর প্ল্যান (২০ ও ১২ ফুট প্রশস্ত রাস্তা)')">
+              <img
+                src="public/images/dream-city/floor_plan_3d.jpg"
+                alt="Dream City 3D Isometric Master Floor Plan"
+                class="w-full h-auto object-contain group-hover:scale-105 transition-transform duration-500"
+              />
+              <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                <span class="px-4 py-2 rounded-full bg-gold-500 text-navy-950 font-bold text-xs uppercase tracking-wider flex items-center gap-2 shadow-xl">
+                  <i class="fa-solid fa-magnifying-glass-plus"></i>
+                  <span>হাই-রেজোলিউশনে দেখতে ক্লিক করুন</span>
+                </span>
+              </div>
+            </div>
+
+            <!-- Road Labels -->
+            <div class="flex flex-wrap items-center justify-between gap-2 text-xs font-semibold pt-3 px-1">
+              <span class="text-gold-400 flex items-center gap-1.5">
+                <i class="fa-solid fa-road"></i>
+                <span>২০'-০" প্রশস্ত রাস্তা</span>
+              </span>
+              <span class="text-gray-300 flex items-center gap-1.5">
+                <i class="fa-solid fa-road"></i>
+                <span>১২'-০" প্রশস্ত রাস্তা</span>
+              </span>
+            </div>
+          </div>
+
+          <div class="p-4 rounded-2xl bg-white/[0.02] border border-white/10 text-center">
+            <p class="text-xs italic text-gray-300">
+              “নিজস্ব আবাসন শুধু একটি ঠিকানা নয় এটি পরিবারের নিরাপত্তা, প্রশান্তি ও ভবিষ্যৎ প্রজন্মের জন্য একটি স্থায়ী আশ্রয়।”
+            </p>
+          </div>
+        </div>
+
+        <!-- Right: Specs Features -->
+        <div class="lg:col-span-6 space-y-6">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+            <div class="p-4 rounded-2xl bg-[#0A0F1D] border border-white/10 flex items-start gap-3">
+              <span class="w-8 h-8 rounded-lg bg-gold-500/10 text-gold-400 flex items-center justify-center text-sm flex-shrink-0 mt-0.5">
+                <i class="fa-solid fa-bed"></i>
+              </span>
+              <div>
+                <strong class="text-sm text-white block">৩টি বেডরুম</strong>
+                <p class="text-xs text-gray-400 font-light mt-0.5">সুপ্রশস্ত বেডরুম, বড় জানালা ও মনোরম ভিউ।</p>
+              </div>
+            </div>
+
+            <div class="p-4 rounded-2xl bg-[#0A0F1D] border border-white/10 flex items-start gap-3">
+              <span class="w-8 h-8 rounded-lg bg-gold-500/10 text-gold-400 flex items-center justify-center text-sm flex-shrink-0 mt-0.5">
+                <i class="fa-solid fa-couch"></i>
+              </span>
+              <div>
+                <strong class="text-sm text-white block">ড্রয়িং ও ডাইনিং</strong>
+                <p class="text-xs text-gray-400 font-light mt-0.5">পারিবারিক আড্ডা ও মেহমান আপ্যায়নের জন্য সুপরিসর স্পেস।</p>
+              </div>
+            </div>
+
+            <div class="p-4 rounded-2xl bg-[#0A0F1D] border border-white/10 flex items-start gap-3">
+              <span class="w-8 h-8 rounded-lg bg-gold-500/10 text-gold-400 flex items-center justify-center text-sm flex-shrink-0 mt-0.5">
+                <i class="fa-solid fa-kitchen-set"></i>
+              </span>
+              <div>
+                <strong class="text-sm text-white block">বড় এল-আকৃতির কিচেন</strong>
+                <p class="text-xs text-gray-400 font-light mt-0.5">পর্যাপ্ত ক্যাবিনেট স্পেস, চিমনি পয়েন্ট ও বাতাস চলাচলের জানালা।</p>
+              </div>
+            </div>
+
+            <div class="p-4 rounded-2xl bg-[#0A0F1D] border border-white/10 flex items-start gap-3">
+              <span class="w-8 h-8 rounded-lg bg-gold-500/10 text-gold-400 flex items-center justify-center text-sm flex-shrink-0 mt-0.5">
+                <i class="fa-solid fa-bath"></i>
+              </span>
+              <div>
+                <strong class="text-sm text-white block">৩টি আধুনিক টয়লেট</strong>
+                <p class="text-xs text-gray-400 font-light mt-0.5">আধুনিক সেনিটারি ফিটিংস সমৃদ্ধ পরিচ্ছন্ন বাথরুম।</p>
+              </div>
+            </div>
+
+            <div class="p-4 rounded-2xl bg-[#0A0F1D] border border-white/10 flex items-start gap-3">
+              <span class="w-8 h-8 rounded-lg bg-gold-500/10 text-gold-400 flex items-center justify-center text-sm flex-shrink-0 mt-0.5">
+                <i class="fa-solid fa-door-open"></i>
+              </span>
+              <div>
+                <strong class="text-sm text-white block">২টি প্রশস্ত বারান্দা</strong>
+                <p class="text-xs text-gray-400 font-light mt-0.5">সকালের রোদ ও উন্মুক্ত বাতাস উপভোগ করার সুবিধা।</p>
+              </div>
+            </div>
+
+            <div class="p-4 rounded-2xl bg-[#0A0F1D] border border-white/10 flex items-start gap-3">
+              <span class="w-8 h-8 rounded-lg bg-gold-500/10 text-gold-400 flex items-center justify-center text-sm flex-shrink-0 mt-0.5">
+                <i class="fa-solid fa-sun"></i>
+              </span>
+              <div>
+                <strong class="text-sm text-white block">পর্যাপ্ত প্রাকৃতিক আলো-বাতাস</strong>
+                <p class="text-xs text-gray-400 font-light mt-0.5">ক্রস ভেন্টিলেশনের মাধ্যমে সারাদিন ঘরে ঘরে সতেজ বাতাস।</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Location Advantage -->
+          <div class="p-5 rounded-2xl border border-gold-500/30 bg-gold-500/[0.04] space-y-2.5">
+            <div class="flex items-center gap-2 text-gold-400 font-bold text-sm">
+              <i class="fa-solid fa-map-location-dot"></i>
+              <span>প্লটের অবস্থান ও বিশেষ সুবিধা</span>
+            </div>
+            <p class="text-xs text-gray-300 leading-relaxed font-light">
+              প্লটের দুই পাশে প্রশস্ত রাস্তা — এক পাশে ২০ ফুট এবং অপর পাশে ১২ ফুট প্রশস্ত রাস্তা; এছাড়া প্লটের আরেক পাশে রয়েছে ৩০ ফুট প্রশস্ত সরকারি খাল, যার ফলে প্রাকৃতিক উন্মুক্ত বাতাস সর্বদা বজায় থাকে।
+            </p>
+            <div class="pt-2 border-t border-gold-500/20 flex items-center gap-2 text-xs text-gold-300 font-semibold">
+              <i class="fa-solid fa-bus"></i>
+              <span>প্লটটি সানারপাড়/সাইনবোর্ড বাস স্টেশন থেকে মাত্র ৫ মিনিটের দূরত্বে অবস্থিত।</span>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- ==========================================================================
+         SECTION 4: Minimized Unique Sequential Gallery (মিনিমাইজড সিকোয়েন্স গ্যালারি)
+         ========================================================================== -->
+    <section id="gallery" class="py-12 sm:py-14 bg-[#070B14] border-y border-white/10">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <!-- Compact Header + Inline Filters & Controls -->
+        <div class="mini-gallery-header">
+          <div class="mini-gallery-heading">
+            <span class="pill-badge">মিনিমাইজড ভিজ্যুয়াল স্ট্রিপ</span>
+            <h2 class="text-xl sm:text-2xl font-serif font-bold text-white tracking-tight mt-2">
+              ড্রিম সিটির স্থাপত্য গ্যালারি
+            </h2>
+          </div>
+
+          <div class="mini-gallery-toolbar">
+            <!-- Compact Category Filter Pills -->
+            <div class="mini-gallery-filters" role="group" aria-label="গ্যালারি ক্যাটাগরি ফিল্টার">
+              <button type="button" data-filter="all" class="gallery-filter-btn active">সব (৯)</button>
+              <button type="button" data-filter="exterior" class="gallery-filter-btn">বহিরাঙ্গন</button>
+              <button type="button" data-filter="interiors" class="gallery-filter-btn">ইন্টেরিয়র</button>
+              <button type="button" data-filter="floorplan" class="gallery-filter-btn">৩ডি প্ল্যান</button>
+              <button type="button" data-filter="documents" class="gallery-filter-btn">দলিল</button>
+            </div>
+
+            <!-- Finite Sequence Controls -->
+            <div class="mini-gallery-nav">
+              <span id="mini-gallery-counter" class="mini-gallery-counter num-font">০১ / ০৯</span>
+              <button type="button" id="mini-gallery-prev" class="mini-gallery-step-btn" aria-label="আগের ছবি">
+                <i class="fa-solid fa-chevron-left"></i>
+              </button>
+              <button type="button" id="mini-gallery-next" class="mini-gallery-step-btn" aria-label="পরের ছবি">
+                <i class="fa-solid fa-chevron-right"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Compact Sequential Filmstrip Container -->
+        <div id="mini-gallery-shell" class="mini-gallery-shell">
+          <div id="mini-gallery-track" class="mini-gallery-track" tabindex="0" role="region" aria-label="ড্রিম সিটি মিনিমাইজড ছবি গ্যালারি">
+
+            <!-- 01: Night Facade -->
+            <button type="button" class="gallery-item mini-gallery-card" style="--seq-i: 0;" data-category="exterior" data-gallery-index="0" data-src="public/images/dream-city/islamic_villa_night.jpg" data-caption="ড্রিম সিটি — গ্র্যান্ড ইসলামিক আর্কিটেকচারাল ফ্যাসাড (রাতের দৃশ্য)">
+              <div class="mini-card-media">
+                <img src="public/images/dream-city/islamic_villa_night.jpg" alt="ড্রিম সিটি রাতের বহিরাঙ্গন" loading="lazy">
+                <span class="mini-card-seq num-font">০১</span>
+                <span class="mini-card-zoom"><i class="fa-solid fa-expand"></i></span>
+              </div>
+              <div class="mini-card-meta">
+                <span class="mini-card-cat">বহিরাঙ্গন</span>
+                <h4 class="mini-card-title">রাতের ইসলামিক ফ্যাসাড</h4>
+              </div>
+            </button>
+
+            <!-- 02: Sunset Villa -->
+            <button type="button" class="gallery-item mini-gallery-card" style="--seq-i: 1;" data-category="exterior" data-gallery-index="1" data-src="public/images/dream-city/islamic_villa_sunset.jpg" data-caption="ড্রিম সিটি — সূর্যাস্তের আলোয় নান্দনিক বহিরঙ্গন">
+              <div class="mini-card-media">
+                <img src="public/images/dream-city/islamic_villa_sunset.jpg" alt="সূর্যাস্তের আলোয় ড্রিম সিটি" loading="lazy">
+                <span class="mini-card-seq num-font">০২</span>
+                <span class="mini-card-zoom"><i class="fa-solid fa-expand"></i></span>
+              </div>
+              <div class="mini-card-meta">
+                <span class="mini-card-cat">বহিরাঙ্গন</span>
+                <h4 class="mini-card-title">সূর্যাস্তে নান্দনিক ভিলা</h4>
+              </div>
+            </button>
+
+            <!-- 03: Islamic Mashrabiya -->
+            <button type="button" class="gallery-item mini-gallery-card" style="--seq-i: 2;" data-category="exterior" data-gallery-index="2" data-src="public/images/dream-city/islamic_villa_mashrabiya.webp" data-caption="ড্রিম সিটি — ইসলামিক মাশরাবিয়া আর্কিটেকচারাল ফ্যাসাড">
+              <div class="mini-card-media">
+                <img src="public/images/dream-city/islamic_villa_mashrabiya.webp" alt="ইসলামিক মাশরাবিয়া ফ্যাসাড" loading="lazy">
+                <span class="mini-card-seq num-font">০৩</span>
+                <span class="mini-card-zoom"><i class="fa-solid fa-expand"></i></span>
+              </div>
+              <div class="mini-card-meta">
+                <span class="mini-card-cat">বহিরাঙ্গন</span>
+                <h4 class="mini-card-title">ইসলামিক মাশরাবিয়া জোন</h4>
+              </div>
+            </button>
+
+            <!-- 04: 3D Floor Plan -->
+            <button type="button" class="gallery-item mini-gallery-card" style="--seq-i: 3;" data-category="floorplan" data-gallery-index="3" data-src="public/images/dream-city/floor_plan_3d.jpg" data-caption="ড্রিম সিটি — ১৩০৫ স্কয়ার ফিটের থ্রিডি আইসোমেট্রিক ফ্লোর প্ল্যান">
+              <div class="mini-card-media">
+                <img src="public/images/dream-city/floor_plan_3d.jpg" alt="১৩০৫ স্কয়ার ফিট ৩ডি ফ্লোর প্ল্যান" loading="lazy">
+                <span class="mini-card-seq num-font">০৪</span>
+                <span class="mini-card-zoom"><i class="fa-solid fa-expand"></i></span>
+              </div>
+              <div class="mini-card-meta">
+                <span class="mini-card-cat">৩ডি প্ল্যান</span>
+                <h4 class="mini-card-title">১৩০৫ বর্গফুট ফ্লোর প্ল্যান</h4>
+              </div>
+            </button>
+
+            <!-- 05: Master Bedroom -->
+            <button type="button" class="gallery-item mini-gallery-card" style="--seq-i: 4;" data-category="interiors" data-gallery-index="4" data-src="https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=1800&q=85" data-caption="ড্রিম সিটি — মাস্টার বেডরুম স্যুইট ও প্রাইভেট ব্যালকনি ভিউ">
+              <div class="mini-card-media">
+                <img src="https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=600&q=80" alt="মাস্টার বেডরুম স্যুইট" loading="lazy">
+                <span class="mini-card-seq num-font">০৫</span>
+                <span class="mini-card-zoom"><i class="fa-solid fa-expand"></i></span>
+              </div>
+              <div class="mini-card-meta">
+                <span class="mini-card-cat">ইন্টেরিয়র</span>
+                <h4 class="mini-card-title">মাস্টার বেডরুম ও বারান্দা</h4>
+              </div>
+            </button>
+
+            <!-- 06: Modern L-Shaped Kitchen -->
+            <button type="button" class="gallery-item mini-gallery-card" style="--seq-i: 5;" data-category="interiors" data-gallery-index="5" data-src="https://images.unsplash.com/photo-1600565193348-f74bd3c7ccdf?auto=format&fit=crop&w=1800&q=85" data-caption="ড্রিম সিটি — সুপ্রশস্ত আধুনিক এল-আকৃতির কিচেন">
+              <div class="mini-card-media">
+                <img src="https://images.unsplash.com/photo-1600565193348-f74bd3c7ccdf?auto=format&fit=crop&w=600&q=80" alt="আধুনিক এল-আকৃতির কিচেন" loading="lazy">
+                <span class="mini-card-seq num-font">০৬</span>
+                <span class="mini-card-zoom"><i class="fa-solid fa-expand"></i></span>
+              </div>
+              <div class="mini-card-meta">
+                <span class="mini-card-cat">ইন্টেরিয়র</span>
+                <h4 class="mini-card-title">আধুনিক এল-আকৃতির কিচেন</h4>
+              </div>
+            </button>
+
+            <!-- 07: Drawing & Living Space -->
+            <button type="button" class="gallery-item mini-gallery-card" style="--seq-i: 6;" data-category="interiors" data-gallery-index="6" data-src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1800&q=85" data-caption="ড্রিম সিটি — সুসজ্জিত ড্রয়িং ও ডাইনিং হল">
+              <div class="mini-card-media">
+                <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=600&q=80" alt="ড্রয়িং ও লিভিং স্পেস" loading="lazy">
+                <span class="mini-card-seq num-font">০৭</span>
+                <span class="mini-card-zoom"><i class="fa-solid fa-expand"></i></span>
+              </div>
+              <div class="mini-card-meta">
+                <span class="mini-card-cat">ইন্টেরিয়র</span>
+                <h4 class="mini-card-title">ড্রয়িং ও লিভিং হল</h4>
+              </div>
+            </button>
+
+            <!-- 08: Basement Parking B1 -->
+            <button type="button" class="gallery-item mini-gallery-card" style="--seq-i: 7;" data-category="exterior" data-gallery-index="7" data-src="https://images.unsplash.com/photo-1590674899484-d5640e854abe?auto=format&fit=crop&w=1800&q=85" data-caption="ড্রিম সিটি — বেজমেন্ট কার পার্কিং B1">
+              <div class="mini-card-media">
+                <img src="https://images.unsplash.com/photo-1590674899484-d5640e854abe?auto=format&fit=crop&w=600&q=80" alt="বেজমেন্ট কার পার্কিং B1" loading="lazy">
+                <span class="mini-card-seq num-font">০৮</span>
+                <span class="mini-card-zoom"><i class="fa-solid fa-expand"></i></span>
+              </div>
+              <div class="mini-card-meta">
+                <span class="mini-card-cat">পার্কিং B1</span>
+                <h4 class="mini-card-title">বেজমেন্ট কার পার্কিং বে</h4>
+              </div>
+            </button>
+
+            <!-- 09: Registered Legal Deed -->
+            <button type="button" class="gallery-item mini-gallery-card" style="--seq-i: 8;" data-category="documents" data-gallery-index="8" data-src="public/images/dream-city/legal_deed_document.svg" data-caption="গণপ্রজাতন্ত্রী বাংলাদেশ সরকার — নিবন্ধিত সাফ-কবলা দলিল ও সাব-রেজিস্ট্রি সিল">
+              <div class="mini-card-media mini-card-media-doc">
+                <img src="public/images/dream-city/legal_deed_document.svg" alt="নিবন্ধিত সাফ-কবলা দলিল" loading="lazy">
+                <span class="mini-card-seq num-font">০৯</span>
+                <span class="mini-card-zoom"><i class="fa-solid fa-expand"></i></span>
+              </div>
+              <div class="mini-card-meta">
+                <span class="mini-card-cat">দলিল</span>
+                <h4 class="mini-card-title">নিবন্ধিত সাফ-কবলা দলিল</h4>
+              </div>
+            </button>
+
+          </div>
+
+          <!-- Compact Bottom Sequence Progress & Completion Cue -->
+          <div class="mini-gallery-footer">
+            <div class="mini-gallery-progress-track" aria-hidden="true">
+              <div id="mini-gallery-progress-fill" class="mini-gallery-progress-fill"></div>
+            </div>
+            <span id="mini-gallery-status" class="mini-gallery-status">স্ক্রল করে একে একে সব ছবি দেখুন</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         SECTION 5: Pricing & Step-by-Step Installments (মূল্য ও সহজ কিস্তি)
+         ========================================================================== -->
+    <section id="pricing" class="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-3xl mx-auto mb-14">
+        <span class="pill-badge mb-3">স্বচ্ছ আর্থিক পরিকল্পনা</span>
+        <h2 class="text-2xl sm:text-4xl font-serif font-bold text-white tracking-tight mb-3">
+          মূল্য ও সহজ কিস্তির বিবরণ
+        </h2>
+        <p class="text-gray-400 text-xs sm:text-sm leading-relaxed max-w-2xl mx-auto">
+          দক্ষিণ সানারপাড়, ডেমরায় সবচেয়ে সাশ্রয়ী ও নিরাপদ আবাসন। প্রথমে শতভাগ রেজিস্ট্রি দলিলের মাধ্যমে জমির শেয়ার ক্রয়, এরপর কাজের অগ্রগতি অনুযায়ী সহজ কিস্তিতে নির্মাণ খরচ।
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start mb-10">
+        
+        <!-- Left: Financial Breakdown (7 cols) -->
+        <div class="lg:col-span-7 space-y-5">
+          
+          <!-- Card 1: Land Share -->
+          <div class="p-6 rounded-3xl glass-panel border border-white/10 hover:border-gold-500/40 transition-all shadow-xl">
+            <div class="flex flex-wrap items-center justify-between gap-2 pb-3 mb-3 border-b border-white/10">
+              <span class="font-bold text-sm text-white">১. জমির শেয়ারের মূল্য</span>
+              <span class="text-[10px] px-2.5 py-0.5 rounded-full bg-gold-500/10 text-gold-400 font-semibold">১০০% সাফ-কবলা রেজিস্ট্রি</span>
+            </div>
+            <div class="flex flex-wrap items-baseline justify-between gap-2">
+              <span class="text-2xl sm:text-4xl font-serif font-bold text-gold-400"><span class="num-font">১৭,৫০,০০০/-</span> টাকা</span>
+              <span class="text-xs text-gray-400 font-medium">এককালীন প্রদেয়</span>
+            </div>
+            <p class="text-xs text-gray-300 mt-2.5 font-light leading-relaxed">
+              জমির একক নিরঙ্কুশ ও আনুপাতিক মালিকানার সম্পূর্ণ সাফ-কবলা সাব-রেজিস্ট্রির এককালীন মূল্য।
+            </p>
+          </div>
+
+          <!-- Card 2: Construction Cost -->
+          <div class="p-6 rounded-3xl glass-panel border border-white/10 hover:border-gold-500/40 transition-all shadow-xl">
+            <div class="flex flex-wrap items-center justify-between gap-2 pb-3 mb-3 border-b border-white/10">
+              <span class="font-bold text-sm text-white">২. আনুমানিক নির্মাণ খরচ</span>
+              <span class="text-[10px] px-2.5 py-0.5 rounded-full bg-emerald-500/10 text-emerald-400 font-semibold">ধাপে ধাপে কিস্তিতে</span>
+            </div>
+            <div class="flex flex-wrap items-baseline justify-between gap-2">
+              <span class="text-2xl sm:text-4xl font-serif font-bold text-white"><span class="num-font">২০,০০,০০০/-</span> টাকা</span>
+              <span class="text-xs text-emerald-400 font-medium">২০২৭ – ২০২৯ সাল</span>
+            </div>
+            <p class="text-xs text-gray-300 mt-2.5 font-light leading-relaxed">
+              নির্মাণ খরচ এককালীন নয়, বরং কাজের অগ্রগতি অনুযায়ী অল্প অল্প করে ধাপে ধাপে কিস্তিতে পরিশোধ করতে হবে।
+            </p>
+          </div>
+
+          <!-- Card 3: Total Estimated Cost & Savings -->
+          <div class="p-6 rounded-3xl bg-gradient-to-r from-gold-500/15 via-gold-500/5 to-transparent border-2 border-gold-500/40 shadow-2xl">
+            <div class="flex flex-wrap items-center justify-between gap-2 pb-3 mb-3 border-b border-gold-500/20">
+              <span class="font-bold text-sm text-white">মোট সম্ভাব্য খরচ (জমি + নির্মাণ)</span>
+              <span class="text-[11px] sm:text-xs px-3 py-1 rounded-full bg-emerald-500 text-navy-950 font-bold uppercase tracking-wider">বর্তমানে সেভ: ২৫,০০,০০০/- টাকা</span>
+            </div>
+            <div class="flex flex-wrap items-baseline justify-between gap-2">
+              <span class="text-2xl sm:text-4xl font-serif font-bold text-gold-400"><span class="num-font">৩৭,৫০,০০০/-</span> টাকা</span>
+              <span class="text-xs text-gray-300">সম্ভাব্য মোট ব্যয়</span>
+            </div>
+            <p class="text-xs text-gray-300 mt-2.5 leading-relaxed font-light">
+              বর্তমানে সানারপাড়/ডেমরা এলাকায় এই মানের রেডি ফ্ল্যাটের বাজারমূল্য প্রায় ৬২,৫০,০০০+ টাকা। জমি শেয়ার প্রকল্পে অংশ নিয়ে আপনি সরাসরি প্রায় ২৫ লাখ টাকা সেভ করতে পারছেন!
+            </p>
+          </div>
+
+        </div>
+
+        <!-- Right: Timeline & Consultation (5 cols) -->
+        <div class="lg:col-span-5 space-y-5">
+          <div class="p-6 rounded-3xl glass-panel border border-white/10 shadow-xl space-y-5">
+            <h3 class="text-base font-serif font-bold text-white pb-3 border-b border-white/10 flex items-center gap-2">
+              <i class="fa-solid fa-clock-rotate-left text-gold-400"></i>
+              <span>প্রকল্পের নির্মাণ সময়সূচী</span>
+            </h3>
+
+            <div class="space-y-4 text-xs">
+              <div class="flex items-center justify-between p-3.5 rounded-xl bg-white/[0.02] border border-white/10">
+                <div>
+                  <span class="text-gray-400 block font-medium">নির্মাণ কাজ শুরু</span>
+                  <span class="text-[11px] text-gold-400">অন সাইট পাইলিং ও বেজমেন্ট</span>
+                </div>
+                <strong class="text-xl font-serif font-bold text-gold-400 num-font">২০২৭</strong>
+              </div>
+
+              <div class="flex items-center justify-between p-3.5 rounded-xl bg-white/[0.02] border border-white/10">
+                <div>
+                  <span class="text-gray-400 block font-medium">নির্মাণ কাজ সম্পন্নের সম্ভাব্য সময়</span>
+                  <span class="text-[11px] text-emerald-400">চাবি হস্তান্তর ও বসবাস</span>
+                </div>
+                <strong class="text-xl font-serif font-bold text-emerald-400 num-font">২০২৯</strong>
+              </div>
+            </div>
+
+            <p class="text-[11px] text-gray-400 text-center">
+              আনুমানিক ২৪ থেকে ৩০ মাসের সময়কাল
+            </p>
+          </div>
+
+          <div class="p-6 rounded-3xl bg-gold-500/10 border border-gold-500/40 shadow-xl text-center space-y-3">
+            <span class="w-12 h-12 rounded-2xl bg-gold-500/20 text-gold-400 border border-gold-500/30 flex items-center justify-center text-xl mx-auto shadow-md">
+              <i class="fa-solid fa-headset"></i>
+            </span>
+            <h4 class="text-base font-bold text-white">সরাসরি পরামর্শ ও সাইট পরিদর্শন</h4>
+            <p class="text-xs text-gray-300 leading-relaxed font-light">
+              ড্রিম সিটির জমি শেয়ার বরাদ্দ ও নির্মাণ অগ্রগতি সম্পর্কে যেকোনো তথ্যের জন্য সরাসরি যোগাযোগ করুন।
+            </p>
+            <a href="#contact" class="btn-gold block w-full py-3 rounded-xl font-bold text-xs uppercase tracking-wider text-navy-950 shadow-lg">
+              যোগাযোগ ও বুকিং আবেদন
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- ==========================================================================
+         SECTION 6: Land Documents & Legal Records (জমির দলিল ও রেকর্ড তথ্য)
+         ========================================================================== -->
+    <section id="documents" class="py-20 bg-[#070B14] border-y border-white/10">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="text-center max-w-3xl mx-auto mb-14">
+          <span class="pill-badge mb-3">আইনি সুরক্ষা ও স্বচ্ছতা</span>
+          <h2 class="text-2xl sm:text-4xl font-serif font-bold text-white tracking-tight mb-3">
+            জমির দলিল ও রেকর্ড তথ্য
+          </h2>
+          <p class="text-gray-400 text-xs sm:text-sm leading-relaxed max-w-2xl mx-auto">
+            ড্রিম সিটির জমি ১০০% নির্ভেজাল, নিরঙ্কুশ, খতিয়ানভুক্ত ও নিষ্কণ্টক। যেকোনো আইনি নিরীক্ষার জন্য উন্মুক্ত।
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+          
+          <!-- Table -->
+          <div class="lg:col-span-8 glass-panel rounded-3xl overflow-hidden border border-white/10 shadow-2xl">
+            <div class="legal-table-wrap overflow-x-auto" tabindex="0" role="region" aria-label="জমির দলিল ও রেকর্ড তথ্য">
+              <table class="legal-table">
+                <thead>
+                  <tr class="text-xs font-bold text-gold-400">
+                    <th class="py-3.5 px-4">দলিল ও রেকর্ডের বিবরণ</th>
+                    <th class="py-3.5 px-4">অফিসিয়াল নিবন্ধিত তথ্যাদি</th>
+                    <th class="py-3.5 px-4 text-right">যাচাইকরণ স্ট্যাটাস</th>
+                  </tr>
+                </thead>
+                <tbody class="text-gray-300">
+                  <tr>
+                    <td class="font-bold text-white">লোকেশন</td>
+                    <td>দক্ষিণ সানারপাড়, ডেমরা, ঢাকা (সানারপাড়/সাইনবোর্ড বাস স্টেশন থেকে মাত্র ৫ মিনিটের দূরত্ব)</td>
+                    <td class="text-right"><span class="px-2 py-0.5 rounded text-[10px] font-semibold bg-emerald-500/10 text-emerald-400">১০০% ভেরিফাইড</span></td>
+                  </tr>
+                  <tr>
+                    <td class="font-bold text-white">জে.এল নম্বর</td>
+                    <td>সি.এস ৩৩০ নং, এস.এ ১৬৪ নং, আর.এস ২৭ নং এবং সিটি জরিপে ৩২ নং</td>
+                    <td class="text-right"><span class="px-2 py-0.5 rounded text-[10px] font-semibold bg-emerald-500/10 text-emerald-400">১০০% ভেরিফাইড</span></td>
+                  </tr>
+                  <tr>
+                    <td class="font-bold text-white">খতিয়ান নম্বর</td>
+                    <td>সি.এস ২১৭ নং, এস.এ ২৯২ নং, আর.এস ২৮১ নং, ঢাকা সিটি জরিপে ৩৩৭৬, ৩৪৫৪, ১২৮৭, ২৬২০, ৯৪ নং</td>
+                    <td class="text-right"><span class="px-2 py-0.5 rounded text-[10px] font-semibold bg-emerald-500/10 text-emerald-400">১০০% ভেরিফাইড</span></td>
+                  </tr>
+                  <tr>
+                    <td class="font-bold text-white">নামজারি / খারিজ</td>
+                    <td>১৬৩৩৭, ১৭২৩৪ ও ১৯৬০৫ নং যাহা ৮৮/৮৫, ৩০/৯০, ১২৩/১০২ নং জোত ভুক্ত</td>
+                    <td class="text-right"><span class="px-2 py-0.5 rounded text-[10px] font-semibold bg-emerald-500/10 text-emerald-400">১০০% ভেরিফাইড</span></td>
+                  </tr>
+                  <tr>
+                    <td class="font-bold text-white">দাগ নম্বর</td>
+                    <td>সি.এস ও এস.এ ১৬৯৬ নং, আর.এস ২৯৬৭ নং, ঢাকা সিটি জরিপের ১৩২৩৭, ১৩২৩৫, ১৩২৩৬, ১৩২৩২, ১৩২৩৩ নং</td>
+                    <td class="text-right"><span class="px-2 py-0.5 rounded text-[10px] font-semibold bg-emerald-500/10 text-emerald-400">১০০% ভেরিফাইড</span></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <div class="p-4 bg-white/[0.02] border-t border-white/10 flex items-center gap-3 text-xs text-gray-400">
+              <i class="fa-solid fa-circle-info text-gold-400 text-sm flex-shrink-0"></i>
+              <span>
+                প্রত্যেক শেয়ার গ্রহীতাকে জমির আনুপাতিক মালিকানার সাফ-কবলা সাব-রেজিস্ট্রি দলিল ও খারিজ/নামজারি নিশ্চিত করা হবে।
+              </span>
+            </div>
+          </div>
+
+          <!-- Document Artwork -->
+          <div class="lg:col-span-4 space-y-4">
+            <div class="glass-panel rounded-3xl p-4 border border-white/10 shadow-2xl cursor-pointer group" onclick="openLightbox('public/images/dream-city/legal_deed_document.svg', 'গণপ্রজাতন্ত্রী বাংলাদেশ সরকার • নিবন্ধিত সাফ-কবলা দলিল ও সাব-রেজিস্ট্রি সিল')">
+              <div class="relative h-80 rounded-2xl overflow-hidden bg-[#FCFAF2] border border-white/10 p-2">
+                <img
+                  src="public/images/dream-city/legal_deed_document.svg"
+                  alt="Verified Government Land Deed Document"
+                  class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-500 drop-shadow"
+                />
+                <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent pointer-events-none"></div>
+                <div class="absolute bottom-3 left-3 right-3 text-white">
+                  <h4 class="text-xs sm:text-sm font-bold text-gold-300">গণপ্রজাতন্ত্রী বাংলাদেশ সরকার</h4>
+                  <p class="text-[11px] text-gray-200">১০০ টাকার নন-জুডিশিয়াল স্ট্যাম্পে রেজিস্ট্রিকৃত দলিল</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         SECTION 7: Contact & Share Booking Form (যোগাযোগ ও বুকিং আবেদন)
+         ========================================================================== -->
+    <section id="contact" class="py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-3xl mx-auto mb-14">
+        <span class="pill-badge mb-3">সরাসরি বুকিং ও পরামর্শ</span>
+        <h2 class="text-2xl sm:text-4xl font-serif font-bold text-white tracking-tight mb-3">
+          ড্রিম সিটির ফ্ল্যাট শেয়ার বুকিং করুন
+        </h2>
+        <p class="text-gray-400 text-xs sm:text-sm leading-relaxed max-w-2xl mx-auto">
+          দক্ষিণ সানারপাড়, ডেমরায় সীমিত সংখ্যক ফ্ল্যাট শেয়ার অবশিষ্ট রয়েছে। বিস্তারিত জানতে সরাসরি যোগাযোগ করুন অথবা নিচের ফর্মটি পূরণ করুন।
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+        
+        <!-- Left: Form (7 cols) -->
+        <div class="lg:col-span-7 glass-panel rounded-3xl p-6 sm:p-8 border border-white/10 shadow-2xl">
+          <form id="contact-form" class="space-y-4">
+            <div>
+              <label class="block text-xs font-semibold text-gray-300 uppercase tracking-wider mb-2">
+                আবেদনের বিষয়
+              </label>
+              <select id="form-intent" class="w-full py-3 px-4 rounded-xl theme-input text-xs sm:text-sm cursor-pointer">
+                <option value="১৩০৫ স্কয়ার ফিট ফ্ল্যাট শেয়ার বুকিং (১৭,৫০,০০০/- জমি শেয়ার)">১৩০৫ স্কয়ার ফিট ফ্ল্যাট শেয়ার বুকিং (১৭,৫০,০০০/- জমি শেয়ার)</option>
+                <option value="সরাসরি সাইট পরিদর্শন ও লোকেশন ভিজিট">সরাসরি সাইট পরিদর্শন ও লোকেশন ভিজিট</option>
+                <option value="জমির মূল দলিল ও আইনি রেকর্ড পর্যালোচনা">জমির মূল দলিল ও আইনি রেকর্ড পর্যালোচনা</option>
+                <option value="ধাপে ধাপে কিস্তির শিডিউল সম্পর্কে পরামর্শ">ধাপে ধাপে কিস্তির শিডিউল সম্পর্কে পরামর্শ</option>
+              </select>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label class="block text-xs font-semibold text-gray-300 uppercase tracking-wider mb-2">
+                  আপনার পূর্ণ নাম <span class="text-gold-400">*</span>
+                </label>
+                <input
+                  type="text"
+                  id="form-name"
+                  required
+                  placeholder="যেমন: মোহাম্মদ আব্দুর রহিম"
+                  class="w-full py-3 px-4 rounded-xl theme-input text-xs sm:text-sm focus:outline-none"
+                />
+              </div>
+
+              <div>
+                <label class="block text-xs font-semibold text-gray-300 uppercase tracking-wider mb-2">
+                  ফোন / হোয়াটসঅ্যাপ নম্বর <span class="text-gold-400">*</span>
+                </label>
+                <input
+                  type="tel"
+                  id="form-phone"
+                  required
+                  placeholder="যেমন: ০১৭১২ ০০০০০০"
+                  class="w-full py-3 px-4 rounded-xl theme-input text-xs sm:text-sm num-font focus:outline-none"
+                />
+              </div>
+            </div>
+
+            <div>
+              <label class="block text-xs font-semibold text-gray-300 uppercase tracking-wider mb-2">
+                আপনার বার্তা / প্রশ্ন
+              </label>
+              <textarea
+                id="form-msg"
+                rows="3"
+                placeholder="ফ্লোর পছন্দ, বুকিং প্রক্রিয়া বা সাইট ভিজিটের উপযুক্ত সময় সম্পর্কে লিখুন..."
+                class="w-full py-3 px-4 rounded-xl theme-input text-xs sm:text-sm focus:outline-none"
+              ></textarea>
+            </div>
+
+            <button
+              type="submit"
+              class="btn-gold w-full py-4 rounded-2xl font-bold text-xs uppercase tracking-wider text-navy-950 flex items-center justify-center gap-2 shadow-xl cursor-pointer">
+              <i class="fa-solid fa-paper-plane text-xs"></i>
+              <span>শেয়ার বুকিং এর আবেদন জমা দিন</span>
+            </button>
+          </form>
+        </div>
+
+        <!-- Right: Office Info & Hotlines (5 cols) -->
+        <div class="lg:col-span-5 space-y-5">
+          <div class="glass-panel-gold rounded-3xl p-6 sm:p-7 border border-gold-500/30 shadow-2xl space-y-5">
+            <div class="flex items-center gap-3 pb-4 border-b border-white/10">
+              <img src="public/images/dream-city/an_noor_logo.svg" alt="An Noor Properties" class="w-10 h-10 object-contain">
+              <div>
+                <h3 class="text-base font-bold text-white">আন নূর প্রপার্টিজ</h3>
+                <p class="text-[11px] text-gold-400 font-semibold tracking-wider uppercase">Building Better Tomorrow</p>
+              </div>
+            </div>
+
+            <div class="space-y-1.5 text-xs">
+              <span class="font-bold text-gold-400 block uppercase tracking-wider text-[10px]">কর্পোরেট অফিসের ঠিকানা:</span>
+              <p class="text-white font-semibold leading-relaxed">মারকাযুস সুন্নাহ [মাদ্রাসা] ঢাকা</p>
+              <p class="text-gray-300 leading-relaxed">মাতুয়াইল মেডিকেল বাস স্ট্যান্ডের উত্তর পাশে, ডেমরা, ঢাকা</p>
+            </div>
+
+            <div class="space-y-2 pt-2 border-t border-white/10 text-xs">
+              <span class="font-bold text-gold-400 block uppercase tracking-wider text-[10px]">সরাসরি যোগাযোগের নম্বর (কল ও হোয়াটসঅ্যাপ):</span>
+              
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-2">
+                <a href="https://wa.me/8801752522322" target="_blank" rel="noopener noreferrer" class="p-3 rounded-xl bg-white/5 border border-white/10 hover:border-emerald-500/50 flex flex-col items-center justify-center text-center transition-all group">
+                  <i class="fa-brands fa-whatsapp text-emerald-400 text-xl mb-1 group-hover:scale-110 transition-transform"></i>
+                  <span class="num-font font-bold text-xs text-white">01752 522 322</span>
+                </a>
+
+                <a href="https://wa.me/8801716489156" target="_blank" rel="noopener noreferrer" class="p-3 rounded-xl bg-white/5 border border-white/10 hover:border-emerald-500/50 flex flex-col items-center justify-center text-center transition-all group">
+                  <i class="fa-brands fa-whatsapp text-emerald-400 text-xl mb-1 group-hover:scale-110 transition-transform"></i>
+                  <span class="num-font font-bold text-xs text-white">01716 489 156</span>
+                </a>
+
+                <a href="https://wa.me/8801920931539" target="_blank" rel="noopener noreferrer" class="p-3 rounded-xl bg-white/5 border border-white/10 hover:border-emerald-500/50 flex flex-col items-center justify-center text-center transition-all group">
+                  <i class="fa-brands fa-whatsapp text-emerald-400 text-xl mb-1 group-hover:scale-110 transition-transform"></i>
+                  <span class="num-font font-bold text-xs text-white">01920 931 539</span>
+                </a>
+              </div>
+            </div>
+
+            <div class="pt-2 border-t border-white/10 text-xs space-y-1">
+              <span class="font-bold text-gold-400 block uppercase tracking-wider text-[10px]">অফিস সময়:</span>
+              <p class="text-gray-300">শনিবার – বৃহস্পতিবার: সকাল ৯:০০ – রাত ৮:০০ (ভিজিটরদের স্বাগতম)</p>
+              <p class="text-[11px] text-gold-400/90 pt-1">
+                প্রকল্পের অবস্থান: দক্ষিণ সানারপাড়, ডেমরা, ঢাকা (সানারপাড়/সাইনবোর্ড বাস স্টেশন থেকে মাত্র ৫ মিনিট)।
+              </p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-[#03050B] border-t border-white/10 pt-16 pb-12 text-gray-400 text-xs">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-8 pb-12 border-b border-white/10">
+        <div class="md:col-span-6 space-y-4">
+          <div class="flex items-center gap-3">
+            <img src="public/images/dream-city/an_noor_logo.svg" alt="An Noor Logo" class="w-10 h-10 object-contain">
+            <div>
+              <span class="text-base font-serif font-bold text-white block">AN NOOR PROPERTIES</span>
+              <span class="text-[10px] text-gold-500 font-semibold uppercase tracking-widest">Building Better Tomorrow</span>
+            </div>
+          </div>
+          <p class="text-gray-400 leading-relaxed max-w-lg font-light">
+            আন নূর প্রপার্টিজ একটি কল্যাণমুখী, সৎ, নীতিবান ও দ্বীনি মূল্যবোধসম্পন্ন আবাসন প্রতিষ্ঠান। ডেমরার দক্ষিণ সানারপাড়ে ড্রিম সিটি আবাসন প্রকল্পের মাধ্যমে আমরা এনে দিচ্ছি ১০০% নির্ভেজাল জমির মালিকানা, আধুনিক ভূমিকম্প সহনশীলতা ও সহজ কিস্তির সুযোগ।
+          </p>
+          <p class="text-xs text-gold-400 font-medium">
+            মারকাযুস সুন্নাহ [মাদ্রাসা] ঢাকা, মাতুয়াইল মেডিকেল বাস স্ট্যান্ডের উত্তর পাশে, ডেমরা, ঢাকা
+          </p>
+        </div>
+
+        <div class="md:col-span-6 space-y-3">
+          <h4 class="text-sm font-bold uppercase tracking-wider text-gold-400">
+            যাচাইকৃত জমির দলিল
+          </h4>
+          <p class="leading-relaxed font-light">
+            সি.এস ৩৩০, এস.এ ১৬৪, আর.এস ২৭ এবং সিটি জরিপে ৩২ নং জে.এল খতিয়ানভুক্ত জমি। নামজারি জোত নং ৮৮/৮৫, ৩০/৯০, ১২৩/১০২।
+          </p>
+          <p class="text-xs font-semibold text-white pt-2">
+            হটলাইন: <span class="num-font">০১৭৫২ ৫২২ ৩২২</span> • <span class="num-font">০১৭১৬ ৪৮৯ ১৫৬</span> • <span class="num-font">০১৯২০ ৯৩১ ৫৩৯</span>
+          </p>
+        </div>
+      </div>
+
+      <div class="pt-8 flex flex-wrap items-center justify-between gap-4 text-[11px] text-gray-400">
+        <p>© ২০২৬ আন নূর প্রপার্টিজ। সর্বস্বত্ব সংরক্ষিত। ড্রিম সিটি আবাসন প্রকল্প।</p>
+        <div class="flex items-center gap-4">
+          <span>দক্ষিণ সানারপাড়, ডেমরা, ঢাকা</span>
+          <span>•</span>
+          <a href="#hero" class="hover:text-gold-400 transition-colors">টপ-এ যান ↑</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Right-Side Contact Dock -->
+  <div id="floating-contact-dock" class="floating-contact-dock">
+    <button
+      type="button"
+      id="floating-contact-trigger"
+      class="floating-contact-trigger"
+      aria-expanded="false"
+      aria-controls="floating-contact-panel"
+      aria-label="যোগাযোগের মাধ্যম দেখুন">
+      <span class="floating-contact-ring" aria-hidden="true"></span>
+      <span class="floating-contact-ring floating-contact-ring-delay" aria-hidden="true"></span>
+      <span class="floating-contact-callout" aria-hidden="true">যোগাযোগ করুন</span>
+      <span class="floating-contact-dot" aria-hidden="true"></span>
+      <i class="fa-solid fa-headset floating-contact-icon-open" aria-hidden="true"></i>
+      <i class="fa-solid fa-xmark floating-contact-icon-close" aria-hidden="true"></i>
+    </button>
+
+    <div id="floating-contact-panel" class="floating-contact-panel" role="region" aria-label="যোগাযোগের অপশনসমূহ" hidden>
+      <div class="floating-contact-head">
+        <span class="floating-contact-brand">আন নূর প্রপার্টিজ</span>
+        <span class="floating-contact-sub">সরাসরি যোগাযোগ করুন</span>
+      </div>
+
+      <nav class="floating-contact-list" aria-label="যোগাযোগের লিংকসমূহ">
+        <a
+          href="https://wa.me/8801752522322?text=আসসালামু%20আলাইকুম,%20ড্রিম%20সিটি%20ফ্ল্যাট%20শেয়ার%20সম্পর্কে%20জানতে%20চাই।"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="floating-contact-item floating-item-wa">
+          <span class="floating-item-icon"><i class="fa-brands fa-whatsapp"></i></span>
+          <span class="floating-item-text">
+            <strong>হোয়াটসঅ্যাপ</strong>
+            <small class="num-font">01752 522 322</small>
+          </span>
+        </a>
+
+        <a href="tel:01752522322" class="floating-contact-item floating-item-call">
+          <span class="floating-item-icon"><i class="fa-solid fa-phone"></i></span>
+          <span class="floating-item-text">
+            <strong>সরাসরি কল করুন</strong>
+            <small class="num-font">01752 522 322</small>
+          </span>
+        </a>
+
+        <a href="tel:01716489156" class="floating-contact-item floating-item-alt">
+          <span class="floating-item-icon"><i class="fa-solid fa-phone-volume"></i></span>
+          <span class="floating-item-text">
+            <strong>বিকল্প হটলাইন</strong>
+            <small class="num-font">01716 489 156</small>
+          </span>
+        </a>
+
+        <a href="https://wa.me/8801920931539" target="_blank" rel="noopener noreferrer" class="floating-contact-item floating-item-alt">
+          <span class="floating-item-icon"><i class="fa-brands fa-whatsapp"></i></span>
+          <span class="floating-item-text">
+            <strong>সহযোগী নম্বর</strong>
+            <small class="num-font">01920 931 539</small>
+          </span>
+        </a>
+
+        <a href="#contact" id="floating-contact-booking-link" class="floating-contact-item floating-item-alt">
+          <span class="floating-item-icon"><i class="fa-solid fa-calendar-check"></i></span>
+          <span class="floating-item-text">
+            <strong>সাইট ভিজিট / বুকিং ফর্ম</strong>
+            <small>অনলাইনে আবেদন করুন</small>
+          </span>
+        </a>
+
+        <button type="button" id="floating-copy-phone" class="floating-contact-item floating-item-alt">
+          <span class="floating-item-icon"><i class="fa-regular fa-copy"></i></span>
+          <span class="floating-item-text">
+            <strong id="floating-copy-label">নম্বর কপি করুন</strong>
+            <small class="num-font">01752 522 322</small>
+          </span>
+        </button>
+      </nav>
+    </div>
+  </div>
+
+  <!-- Lightbox Modal -->
+  <div id="lightbox-modal" class="lightbox-modal" role="dialog" aria-modal="true" aria-label="ছবি প্রিভিউ">
+    <div class="relative max-w-5xl w-full p-4 flex flex-col items-center">
+      <div class="w-full flex items-center justify-between py-2 px-4 mb-2 bg-black/60 backdrop-blur-md rounded-full border border-white/10 text-white text-xs">
+        <div class="flex items-center gap-2.5 min-w-0 mr-4">
+          <span id="lightbox-counter" class="hidden px-2 py-0.5 rounded-full bg-gold-500/20 border border-gold-500/40 text-gold-300 text-[10px] font-bold num-font flex-shrink-0"></span>
+          <span id="lightbox-caption" class="font-semibold text-gold-300 truncate">ড্রিম সিটি</span>
+        </div>
+        <button type="button" id="lightbox-close-btn" aria-label="প্রিভিউ বন্ধ করুন" class="w-7 h-7 rounded-full bg-red-500/20 text-red-400 hover:bg-red-500 hover:text-white flex items-center justify-center transition-colors flex-shrink-0">
+          <i class="fa-solid fa-xmark text-sm"></i>
+        </button>
+      </div>
+      <div class="relative w-full max-h-[80vh] flex items-center justify-center rounded-2xl overflow-hidden border border-white/10 bg-black/40">
+        <button type="button" id="lightbox-prev-btn" aria-label="আগের ছবি" class="lightbox-nav-btn lightbox-nav-prev hidden">
+          <i class="fa-solid fa-chevron-left"></i>
+        </button>
+        <img id="lightbox-img" src="" alt="Fullscreen Preview" class="max-h-[78vh] w-auto max-w-full object-contain">
+        <button type="button" id="lightbox-next-btn" aria-label="পরের ছবি" class="lightbox-nav-btn lightbox-nav-next hidden">
+          <i class="fa-solid fa-chevron-right"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="contact-toast" class="fixed bottom-6 right-6 z-[99999] hidden glass-panel p-4 rounded-2xl border border-gold-500/40 shadow-2xl items-center gap-3 max-w-md">
+    <span class="w-8 h-8 rounded-full bg-emerald-500/20 text-emerald-400 flex items-center justify-center flex-shrink-0">
+      <i class="fa-solid fa-check text-sm"></i>
+    </span>
+    <p class="text-xs text-white leading-relaxed">
+      আলহামদুলিল্লাহ! আপনার আবেদনটি সফলভাবে গৃহীত হয়েছে।
+    </p>
+  </div>
+
+  <!-- Scripts -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js"></script>
+  <script src="js/scrollytelling.js"></script>
+</body>
+</html>

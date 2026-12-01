@@ -1,0 +1,197 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1150" width="800" height="1150" style="background: #FDFBF7; font-family: 'Hind Siliguri', 'Segoe UI', Tahoma, sans-serif;">
+  <defs>
+    <!-- Paper Texture Pattern -->
+    <filter id="paperEffect" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.04" numOctaves="4" result="noise" />
+      <feDiffuseLighting in="noise" lighting-color="#FCF8EE" surfaceScale="1" result="light">
+        <feDistantLight azimuth="60" elevation="50" />
+      </feDiffuseLighting>
+      <feBlend mode="multiply" in="SourceGraphic" in2="light" />
+    </filter>
+
+    <!-- Guilloche Security Pattern -->
+    <pattern id="securityWaves" width="40" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 0 10 Q 10 0, 20 10 T 40 10" fill="none" stroke="#006A4E" stroke-width="0.3" stroke-opacity="0.18" />
+      <path d="M 0 15 Q 10 5, 20 15 T 40 15" fill="none" stroke="#842323" stroke-width="0.3" stroke-opacity="0.12" />
+    </pattern>
+
+    <!-- Metallic Gold Gradient -->
+    <linearGradient id="goldSeal" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FCD34D" />
+      <stop offset="50%" stop-color="#D97706" />
+      <stop offset="100%" stop-color="#92400E" />
+    </linearGradient>
+
+    <!-- Government Red Seal -->
+    <linearGradient id="redStampGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#DC2626" />
+      <stop offset="100%" stop-color="#991B1B" />
+    </linearGradient>
+  </defs>
+
+  <!-- Legal Paper Background -->
+  <rect width="800" height="1150" fill="#FCFAF2" />
+  <rect width="800" height="1150" fill="url(#securityWaves)" />
+
+  <!-- Outer Security Border -->
+  <rect x="25" y="25" width="750" height="1100" fill="none" stroke="#006A4E" stroke-width="2.5" />
+  <rect x="32" y="32" width="736" height="1086" fill="none" stroke="#006A4E" stroke-width="1" stroke-dasharray="4 2" />
+  <rect x="38" y="38" width="724" height="1074" fill="none" stroke="#991B1B" stroke-width="0.75" />
+
+  <!-- ==============================================================
+       TOP SECTION: BANGLADESH GOVERNMENT NON-JUDICIAL STAMP HEADER
+       ============================================================== -->
+  <g transform="translate(0, 0)">
+    <!-- Stamp Top Ribbon Arch -->
+    <path d="M 80 145 C 220 85, 580 85, 720 145 L 720 65 C 580 40, 220 40, 80 65 Z" fill="#006A4E" opacity="0.9" />
+    
+    <!-- Microprint line inside header -->
+    <text x="400" y="80" text-anchor="middle" font-size="12" fill="#FDE047" font-weight="700" letter-spacing="4">
+      গণপ্রজাতন্ত্রী বাংলাদেশ সরকার • GOVERNMENT OF BANGLADESH
+    </text>
+
+    <!-- 100 Taka Stamp Denomination -->
+    <rect x="300" y="95" width="200" height="42" rx="8" fill="#F43F5E" stroke="#FFE4E6" stroke-width="1.5" />
+    <text x="400" y="124" text-anchor="middle" font-size="22" font-weight="900" fill="#FFFFFF" letter-spacing="2">
+      ১০০ টাকা • 100 TK
+    </text>
+
+    <!-- Serial Number & Watermark Barcode Details -->
+    <text x="100" y="180" font-size="15" font-weight="700" fill="#B91C1C" font-family="monospace">
+      সিরিয়াল নং: খ-গ ৯৪২৮৫৭৩
+    </text>
+    <text x="700" y="180" text-anchor="end" font-size="13" font-weight="600" fill="#065F46">
+      নন-জুডিশিয়াল স্ট্যাম্প • DEMRA / 2026
+    </text>
+
+    <!-- National Emblem of Bangladesh (Water Lily & Rice Sheaf Silhouette) -->
+    <g transform="translate(400, 165) scale(0.65)">
+      <circle cx="0" cy="0" r="34" fill="#006A4E" />
+      <circle cx="0" cy="0" r="30" fill="none" stroke="#FDE047" stroke-width="1.5" />
+      <!-- Water Lily stylized -->
+      <path d="M 0 -18 C 6 -10, 8 2, 0 14 C -8 2, -6 -10, 0 -18 Z" fill="#FDE047" />
+      <path d="M 0 14 C 14 6, 20 -4, 18 -12 C 12 -4, 6 6, 0 14 Z" fill="#FDE047" opacity="0.8" />
+      <path d="M 0 14 C -14 6, -20 -4, -18 -12 C -12 -4, -6 6, 0 14 Z" fill="#FDE047" opacity="0.8" />
+      <!-- 4 Stars -->
+      <circle cx="-16" cy="18" r="2.5" fill="#FDE047" />
+      <circle cx="-7" cy="22" r="2.5" fill="#FDE047" />
+      <circle cx="7" cy="22" r="2.5" fill="#FDE047" />
+      <circle cx="16" cy="18" r="2.5" fill="#FDE047" />
+    </g>
+  </g>
+
+  <!-- Horizontal Divider Filigree -->
+  <line x1="80" y1="215" x2="720" y2="215" stroke="#006A4E" stroke-width="2" />
+  <line x1="80" y1="219" x2="720" y2="219" stroke="#991B1B" stroke-width="0.75" />
+
+  <!-- ==============================================================
+       DOCUMENT TITLE & SUB-REGISTRY OFFICE
+       ============================================================== -->
+  <text x="400" y="255" text-anchor="middle" font-size="20" font-weight="800" fill="#1E293B">
+    সাব-রেজিস্ট্রারের কার্যালয়, ডেমরা, ঢাকা
+  </text>
+  <text x="400" y="280" text-anchor="middle" font-size="14" font-weight="700" fill="#006A4E">
+    নিবন্ধিত সাফ-কবলা জমি হস্তান্তর ও নামজারি দলিলপত্র
+  </text>
+  <text x="400" y="302" text-anchor="middle" font-size="12" fill="#64748B">
+    দলিল রেজিস্ট্রেশন আইন ও বাংলাদেশ ভূমি রেকর্ড আইন অনুযায়ী সত্যায়িত অনুলিপি
+  </text>
+
+  <!-- ==============================================================
+       OFFICIAL VERIFIED LAND RECORD TABLE (DRAWN ON LEGAL PAPER)
+       ============================================================== -->
+  <g transform="translate(80, 330)">
+    <!-- Box Frame -->
+    <rect x="0" y="0" width="640" height="420" rx="6" fill="#FFFFFF" fill-opacity="0.85" stroke="#CBD5E1" stroke-width="1.5" />
+    
+    <!-- Table Header Bar -->
+    <rect x="0" y="0" width="640" height="38" rx="6" fill="#006A4E" />
+    <text x="20" y="24" font-size="13" font-weight="700" fill="#FFFFFF">আইনি রেকর্ড ও দলিলের বিবরণ</text>
+    <text x="250" y="24" font-size="13" font-weight="700" fill="#FFFFFF">নিবন্ধিত তথ্যাদি (স্বপ্নের আবাসন - ড্রিম সিটি)</text>
+    <text x="560" y="24" font-size="13" font-weight="700" fill="#FDE047">স্ট্যাটাস</text>
+
+    <!-- Row 1: Location -->
+    <line x1="0" y1="90" x2="640" y2="90" stroke="#E2E8F0" />
+    <text x="20" y="65" font-size="13" font-weight="700" fill="#1E293B">প্রকল্পের লোকেশন:</text>
+    <text x="250" y="60" font-size="12.5" font-weight="600" fill="#0F172A">দক্ষিণ সানারপাড়, ডেমরা, ঢাকা</text>
+    <text x="250" y="78" font-size="11" fill="#475569">সানারপাড়/সাইনবোর্ড বাস স্টেশন হতে মাত্র ৫ মিনিট</text>
+    <text x="560" y="68" font-size="11.5" font-weight="700" fill="#16A34A">যাচাইকৃত ✓</text>
+
+    <!-- Row 2: J.L. No. -->
+    <line x1="0" y1="150" x2="640" y2="150" stroke="#E2E8F0" />
+    <text x="20" y="125" font-size="13" font-weight="700" fill="#1E293B">জে.এল নম্বর:</text>
+    <text x="250" y="125" font-size="12.5" font-weight="700" fill="#0F172A">সি.এস ৩৩০, এস.এ ১৬৪, আর.এস ২৭, সিটি জরিপ ৩২</text>
+    <text x="560" y="125" font-size="11.5" font-weight="700" fill="#16A34A">যাচাইকৃত ✓</text>
+
+    <!-- Row 3: Khatian No. -->
+    <line x1="0" y1="225" x2="640" y2="225" stroke="#E2E8F0" />
+    <text x="20" y="185" font-size="13" font-weight="700" fill="#1E293B">খতিয়ান নম্বর:</text>
+    <text x="250" y="178" font-size="12.5" font-weight="700" fill="#0F172A">সি.এস ২১৭, এস.এ ২৯২, আর.এস ২৮১</text>
+    <text x="250" y="200" font-size="12" fill="#0F172A">ঢাকা সিটি জরিপ খতিয়ান: ৩৩৭৬, ৩৪৫৪, ১২৮৭, ২৬২০, ৯৪ নং</text>
+    <text x="560" y="188" font-size="11.5" font-weight="700" fill="#16A34A">যাচাইকৃত ✓</text>
+
+    <!-- Row 4: Mutation / Namjari -->
+    <line x1="0" y1="300" x2="640" y2="300" stroke="#E2E8F0" />
+    <text x="20" y="260" font-size="13" font-weight="700" fill="#1E293B">নামজারি / জোত:</text>
+    <text x="250" y="255" font-size="12.5" font-weight="700" fill="#0F172A">মিউটেশন কেস নং: ১৬৩৩৭, ১৭২৩৪ ও ১৯৬০৫</text>
+    <text x="250" y="275" font-size="12" fill="#475569">অন্তর্ভুক্ত জোত নম্বর: ৮৮/৮৫, ৩০/৯০, ১২৩/১০২</text>
+    <text x="560" y="265" font-size="11.5" font-weight="700" fill="#16A34A">যাচাইকৃত ✓</text>
+
+    <!-- Row 5: Dag / Plot No. -->
+    <text x="20" y="340" font-size="13" font-weight="700" fill="#1E293B">দাগ / প্লট নম্বর:</text>
+    <text x="250" y="335" font-size="12" font-weight="700" fill="#0F172A">সি.এস ও এস.এ ১৬৯৬, আর.এস ২৯৬৭</text>
+    <text x="250" y="355" font-size="11.5" fill="#0F172A">ঢাকা সিটি জরিপ দাগ: ১৩২৩৭, ১৩২৩৫, ১৩২৩৬, ১৩২৩২, ১৩২৩৩</text>
+    <text x="250" y="380" font-size="11" font-weight="600" fill="#006A4E">রাস্তা: প্লটের দুই পাশে ২০ ফুট ও ১২ ফুট রাস্তা + ৩০ ফুট সরকারি খাল</text>
+    <text x="560" y="348" font-size="11.5" font-weight="700" fill="#16A34A">যাচাইকৃত ✓</text>
+  </g>
+
+  <!-- ==============================================================
+       OFFICIAL SEALS, STAMPS & SIGNATURE ATTESTATION
+       ============================================================== -->
+  <g transform="translate(110, 800)">
+    <!-- Red Circular Official Registrar Seal -->
+    <g transform="translate(60, 90) rotate(-12)">
+      <circle cx="0" cy="0" r="55" fill="none" stroke="#B91C1C" stroke-width="2.5" stroke-dasharray="8 3" opacity="0.85" />
+      <circle cx="0" cy="0" r="48" fill="none" stroke="#B91C1C" stroke-width="1.2" opacity="0.85" />
+      <text x="0" y="-30" text-anchor="middle" font-size="8.5" font-weight="800" fill="#B91C1C">গণপ্রজাতন্ত্রী বাংলাদেশ সরকার</text>
+      <text x="0" y="-12" text-anchor="middle" font-size="11" font-weight="900" fill="#B91C1C">সাব-রেজিস্ট্রি অফিস</text>
+      <text x="0" y="5" text-anchor="middle" font-size="10" font-weight="800" fill="#B91C1C">ডেমরা, ঢাকা</text>
+      <text x="0" y="24" text-anchor="middle" font-size="12" font-weight="900" fill="#B91C1C">★ যাচাইকৃত ★</text>
+      <text x="0" y="38" text-anchor="middle" font-size="8" font-weight="700" fill="#B91C1C">REG. NO: 2026/DMR</text>
+    </g>
+
+    <!-- Gold Foil Certified Ribbon Seal -->
+    <g transform="translate(290, 85)">
+      <!-- Ribbon Tails -->
+      <polygon points="-24,40 -35,80 -20,70 -5,80 -16,40" fill="#92400E" opacity="0.9" />
+      <polygon points="24,40 35,80 20,70 5,80 16,40" fill="#92400E" opacity="0.9" />
+      <!-- Starburst / Cogwheel -->
+      <circle cx="0" cy="0" r="48" fill="url(#goldSeal)" filter="drop-shadow(0 4px 6px rgba(0,0,0,0.15))" />
+      <circle cx="0" cy="0" r="41" fill="none" stroke="#FFFFFF" stroke-width="1.5" stroke-dasharray="3 2" />
+      <text x="0" y="-14" text-anchor="middle" font-size="9" font-weight="800" fill="#451A03">১০০% নির্ভেজাল</text>
+      <text x="0" y="2" text-anchor="middle" font-size="11" font-weight="900" fill="#451A03">সাফ-কবলা</text>
+      <text x="0" y="16" text-anchor="middle" font-size="9" font-weight="800" fill="#451A03">রেজিস্ট্রি দলিল</text>
+      <text x="0" y="29" text-anchor="middle" font-size="8" font-weight="700" fill="#451A03">★ AN NOOR ★</text>
+    </g>
+
+    <!-- Official Signature Block -->
+    <g transform="translate(430, 60)">
+      <!-- Stylized Signature Line -->
+      <path d="M 10 35 C 30 10, 45 40, 70 20 C 90 5, 110 35, 130 15 L 140 35" fill="none" stroke="#1E3A8A" stroke-width="2" stroke-linecap="round" />
+      <line x1="0" y1="45" x2="160" y2="45" stroke="#475569" stroke-width="1.2" />
+      <text x="80" y="62" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1E293B">অনুমোদিত রেজিস্ট্রি কর্মকর্তা</text>
+      <text x="80" y="78" text-anchor="middle" font-size="10" fill="#64748B">ভূমি রেকর্ড ও জরিপ বিভাগ</text>
+      <text x="80" y="93" text-anchor="middle" font-size="9.5" font-weight="600" fill="#006A4E">মারকাযুস সুন্নাহ, ডেমরা, ঢাকা</text>
+    </g>
+  </g>
+
+  <!-- Legal Guarantee Notice Footer -->
+  <rect x="50" y="1030" width="700" height="60" rx="10" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1" />
+  <text x="400" y="1055" text-anchor="middle" font-size="11.5" font-weight="700" fill="#166534">
+    আইনি নিশ্চয়তা: ড্রিম সিটি প্রকল্পের জমি ১০০% নিষ্কণ্টক, নির্ভেজাল, খতিয়ানভুক্ত ও সরাসরি সাফ-কবলা দলিল দ্বারা হস্তান্তরিত।
+  </text>
+  <text x="400" y="1073" text-anchor="middle" font-size="10.5" fill="#15803D">
+    হটলাইন: ০১৭৫২ ৫২২ ৩২২ • ০১৭১৬ ৪৮৯ ১৫৬ | আন নূর প্রপার্টিজ (Building Better Tomorrow)
+  </text>
+
+</svg>

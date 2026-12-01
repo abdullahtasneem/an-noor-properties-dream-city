@@ -1,0 +1,27 @@
+{
+  "name": "an-noor-properties-dream-city",
+  "version": "1.0.0",
+  "description": "An Noor Properties - Dream City Dedicated Official Single-Project Website with GSAP Animations, Complete Bilingual Engine (বাংলা / EN), Interactive 8-Page Prospectus Viewer, and 3D Floor Plan Lightbox.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "real-estate",
+    "an-noor-properties",
+    "dream-city",
+    "demra",
+    "sanarpar",
+    "gsap",
+    "scrolltrigger",
+    "lenis",
+    "tailwind",
+    "bilingual",
+    "bangla",
+    "prospectus",
+    "floorplan"
+  ],
+  "author": "An Noor Properties",
+  "license": "MIT"
+}
